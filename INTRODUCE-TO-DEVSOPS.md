@@ -17,7 +17,7 @@ kelebihan virtualization
 memudahkan dalam deployment dan fleksibelnya dalam manage virtual machine ke server yang lain
 mudah dalam backup dan recovery
 
-# Cara Intsall VMware
+## Cara Intsall VMware
 
 1.install terlebih dahulu di website resmi vmware https://www.vmware.com/products/workstation-player/workstation-player-evaluation.html
 
@@ -71,7 +71,7 @@ mudah dalam backup dan recovery
 
 ![14](https://user-images.githubusercontent.com/111863692/186642861-40cd5f93-d978-4e58-b858-2e75dbe41bea.jpg)
 
-cara instalasi ubuntu server 
+## Cara Instalasi Ubuntu Server 
 
 1.download ubuntu server melalui website resminya https://ubuntu.com/download/server
 
