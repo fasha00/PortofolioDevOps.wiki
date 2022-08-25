@@ -7,7 +7,7 @@ Sesuai nama DevOps adalah Development dan Operation yang bertugas sebagai penghu
 
 plan(perencanaan) - code(membuat code/coding) -build(membuat aplikasi) - test(pengujian aplikasi yang telah di buat) - release(perilisan aplikasi jika sudah siap dan sesuai plan) - Deploy(mulai di jalankan di server) - operate(siap di gunakan untuk user/publik) - monitor(pemantauan oleh tim operasi terhadap aplikasi agar berjalan dengan lancar no error)
 
-Operating System
+# Operating System
 operating system adalah software yang dijalankan pada suatu device yang berguna sebagai penghubung antara software dan hardware agar end user bisa menggunakan device tersebut 
 
 # Virtualization
@@ -102,8 +102,10 @@ mudah dalam backup dan recovery
 ![5](https://user-images.githubusercontent.com/111863692/186675444-4bf889e6-6fc2-4382-b6c9-43cd67afe1a5.jpg)
 
 9.menu berikut untuk menentukan kapasitas memori ubuntu server user
-  Store virtual disk as a single file – opsi ini untuk langsung menetapkan total memori yang di masukkan tanpa di bagi bagi (tidak disarankan user yang memiliki hardisk kecil
-Split virtual disk into multiple files – opsi ini agar memori yang di tetapkan bisa di manage atau bisa bagi bagi 
+
+  -Store virtual disk as a single file : opsi ini untuk langsung menetapkan total memori yang di masukkan tanpa di bagi bagi (tidak 
+                                         disarankan user yang memiliki hardisk kecil)
+  -Split virtual disk into multiple files : opsi ini agar memori yang di tetapkan bisa di manage atau bisa di bagi bagi 
 
 ![6](https://user-images.githubusercontent.com/111863692/186675507-7287a346-f36a-47c3-8a3d-9f9eaa1b674e.jpg)
 
@@ -112,9 +114,15 @@ Split virtual disk into multiple files – opsi ini agar memori yang di tetapkan
 ![7](https://user-images.githubusercontent.com/111863692/186677915-0e135486-04ca-413f-86c9-4264cfff1e10.jpg)
 
 11.di menu ini ada pilihan memory, processor, network adapter yang harus diperhatikan 
- -Memory untuk menentukan penyimpanan data yang akan di gunakan untuk ubuntu server jika tidak memiliki banyak keperluan bisa setting sesuai recommended memory, penyettingan memory juga bisa di lakukan kapan saja.
- -Processor untuk menentukan jumlah core yang digunakan untuk ubuntu server agar performance ubuntu server itu kuat berjalan/lancar dalam memakai ubuntu server, jika merasa pemakaian tidak berat berat sangat bisa pilih sesuai recommended. 
- -Network Adapater berfungsi untuk menghubungkan komputer ke jaringan.
+
+   -Memory untuk menentukan penyimpanan data yang akan di gunakan untuk ubuntu server jika tidak memiliki banyak keperluan bisa setting 
+    sesuai 
+    recommended memory, penyettingan memory juga bisa di lakukan kapan saja.
+
+   -Processor untuk menentukan jumlah core yang digunakan untuk ubuntu server agar performance ubuntu server itu kuat berjalan/lancar dalam 
+    memakai ubuntu server, jika merasa pemakaian tidak berat berat sangat bisa pilih sesuai recommended.
+ 
+   -Network Adapater berfungsi untuk menghubungkan komputer ke jaringan.
  
 ![8](https://user-images.githubusercontent.com/111863692/186678128-4843d5f5-db95-4972-a028-597c277150d7.jpg)
 
@@ -145,8 +153,10 @@ Split virtual disk into multiple files – opsi ini agar memori yang di tetapkan
 ![14](https://user-images.githubusercontent.com/111863692/186686603-a15b4ce6-5315-4026-9842-f50dae73e28d.jpg)
 
 18.berikut kita akan mengubah dari dhcpv4 ke static
-   -DHCP alamat ip yang berubah ubah tiap terhubung kembali pada jaringan tersebut (otomatis)
-   -static alamat ip yang tetap yang diberikan oleh administrator (manual)
+
+   -DHCP : alamat ip yang berubah ubah tiap terhubung kembali pada jaringan tersebut (otomatis)
+
+   -static : alamat ip yang tetap yang diberikan oleh administrator (manual)
 
 ![15](https://user-images.githubusercontent.com/111863692/186687132-05601432-2873-48ed-9c3c-0c8343db0fa1.jpg)
 
@@ -155,12 +165,16 @@ Split virtual disk into multiple files – opsi ini agar memori yang di tetapkan
 ![16](https://user-images.githubusercontent.com/111863692/186688866-44014ebe-2ebe-4ef5-9894-711122ed82e2.jpg)
 
 20.masukan detail IP pada form yang tersedia(masukkan saja IP yang sudah tertera di bagian DHCPv4). Jika sudah langsung tekan saja Save.
+
   -Subnet : Istilah teknologi Informasi yang membedakan Network ID dan Host ID atau sebagai penentu porsi 
            Network ID dan Host ID pada deretan kode biner
+
   -Address : Alamat IP yang akan digunakan untuk Virtual Machine yang akan kalian buat. (kalian dapat 
             mengisi bagian ini dengan IP yang sudah ada di bagian DHCP)
+
   -Gateway : Perangkat komputer yang berfungsi untuk mengkoneksikan sebuah Jaringan komputer terhadap satu 
             jaringan komputer ke yang lain.
+
   -Name servers : nama sebuah web server yang digunakan untuk mengarahkan domain ke server tertentu. 
                  Dibagian Name servers ini kalian cukup memasukkan IP DNS dari google supaya dapat 
                  terhubung dengan browser.
@@ -181,13 +195,15 @@ Split virtual disk into multiple files – opsi ini agar memori yang di tetapkan
 
 ![23](https://user-images.githubusercontent.com/111863692/186692635-27f1dcc1-6f55-4ee8-9633-3d1d3d9af2cb.jpg)
 
-24.di sini kita akan membuat 2 partisi yaitu **root** dan **swap**,pilih di free space(sebagian device tidak ada freespacenya jika begitu enter saja **/dev/sda** maka harusnya akan muncul menu yang sama seperti berikut) 
-  -root :tempat tersimpannya sistem kita
-  -swap :sebagai memori cadangan apabila memori utama penuh
+24.di sini kita akan membuat 2 partisi yaitu **root** dan **swap**, pilih di free space(sebagian device tidak ada freespacenya jika begitu enter saja **/dev/sda** maka harusnya akan muncul menu yang sama seperti berikut) 
+
+  -**root** :tempat tersimpannya sistem kita
+
+  -**swap** :sebagai memori cadangan apabila memori utama penuh
 
 ![25](https://user-images.githubusercontent.com/111863692/186693869-0c4fba1a-53ca-4b43-bf8d-d49243df880d.jpg)
 
-25.pilih size swapnya 1G saja cukup untuk saya lalu create
+25.pilih size swapnya, 1G saja cukup untuk saya lalu create
 
 ![27](https://user-images.githubusercontent.com/111863692/186694266-95ac50ad-be37-4024-9c25-c225a46707cb.jpg)
 
@@ -207,7 +223,7 @@ Split virtual disk into multiple files – opsi ini agar memori yang di tetapkan
 
 ![31](https://user-images.githubusercontent.com/111863692/186697172-66b85dbc-6a35-4672-be55-11f101df6e14.jpg)
 
-30.pilih install open shh serverd dan enter agar kalian bisa meremote server kalian
+30.pilih install open shh server lalu enter agar kalian bisa meremote server kalian
 
 ![33](https://user-images.githubusercontent.com/111863692/186697712-5ae92dc8-a99c-4f16-abc0-d81eb08ddf35.jpg)
 
@@ -230,6 +246,8 @@ Split virtual disk into multiple files – opsi ini agar memori yang di tetapkan
 35.pastikan kalian terhubung ke jaringan untuk pengecekkan bisa menggunakan 
 
 `ping google.com`
+
 ![39](https://user-images.githubusercontent.com/111863692/186699236-85ea1331-7c62-4757-86c6-5190be568ac7.jpg)
-jika muncul sesuai gambar di atas maka kalian sudah siap menggunakan ubuntu server kalian
+
+   jika muncul sesuai gambar di atas maka kalian sudah siap menggunakan ubuntu server kalian
 
