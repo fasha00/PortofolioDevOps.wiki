@@ -69,7 +69,7 @@ salah satu version control system yang memiliki fitur penyimpanan git tidak hany
 
  merge development agar merge dari branch staged sebelumnya lakukan pada tiap branch
 
-15. setelah itu lakukan perintah `git push ll -- golanggit agar push semua file yang siap bada tiap tiap branch
+15. setelah itu lakukan perintah `git push all -- golanggit agar push semua file yang siap bada tiap tiap branch
 
 ![push sekaligus](https://user-images.githubusercontent.com/111863692/186755643-156052b2-6518-42cc-b88a-58f3e584d14a.png)
 
