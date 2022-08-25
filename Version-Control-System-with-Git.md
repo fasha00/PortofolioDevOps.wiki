@@ -4,17 +4,80 @@
 # GIT
 salah satu version control system yang memiliki fitur penyimpanan git tidak hanya berada dalam satu tempat saja. Tetapi semua orang yang terlibat dalam pengkodean proyek akan menyimpan database git, sehingga akan memudahkan dalam mengelola proyek baik offline maupun online
 
-# cara membuat repository masing masing aplikasi
+# cara membuat repository, branch dan push masing masing aplikasi
 
-1.pilih new di bagian kiri
+  Repository adalah suatu penyimpanan file project.
 
-![1G](https://user-images.githubusercontent.com/111863692/186742662-4dff7177-e2b1-4b04-9cf2-b3f87a457a5a.png)
+  dimana kamu bisa menyimpan apapun yang berkaitan dengan project kalian, seperti code, gambar, ataupun audio.
+ 
+  repo sendiri bertempat di penyimpanan atau storage github atau repository local di komputer anda.
+ 
+1.click new di bagian kiri
+![1G](https://user-images.githubusercontent.com/111863692/186748350-11142e93-521b-456d-955a-53897f2e5dbf.png)
 
-2.lalu isi nama repositori 
+2.setelah itu masukkan nama repositori, tentukan deskripsi (optional) dan visibility
+ 
+![2G](https://user-images.githubusercontent.com/111863692/186748692-9bcc1bb0-92c9-4198-83b4-5180c0c50516.png)
 
-![2G](https://user-images.githubusercontent.com/111863692/186742972-eee21db4-5f5f-4e02-b779-3bca1e2b36dd.png)
+3.lalu pilih create repository di git
 
-3.lalu langsung create
+![3G](https://user-images.githubusercontent.com/111863692/186748813-fee5c603-6563-4048-829c-a837be4ba82c.png)
 
-![3G](https://user-images.githubusercontent.com/111863692/186743331-dd776d8e-d52d-4e64-ade9-537fc393223b.png)
+4.lakukan inisiasi di terminal dengan code `git init nodejs`
+
+![git init 11](https://user-images.githubusercontent.com/111863692/186750594-9d8efe4d-d690-4606-af0c-fad2685db9e6.png)
+
+5. agar repository terintergrasi dengan terminal linux harus add git remote pastikan ssh key linux sudah di buat dan di masukkan di setting git (masih di file nodejs)
+   copy link ssh
+![make repo1](https://user-images.githubusercontent.com/111863692/186749162-bda51beb-655f-428d-bce4-04997c394145.png)
+
+6.setelah itu git remote add nodejs git@github.com:fasha00/nodejs.git
+
+7.untuk memastikan git remote terintergrasi bisa cek `git remote -v`
+
+![gitremote1](https://user-images.githubusercontent.com/111863692/186750112-7a14cc42-d0f7-4277-aab8-190502d67a93.png)
+
+7.bisa tambahkan file nodejs yang telah di buat ke repositori nodejs 
+
+![listnode](https://user-images.githubusercontent.com/111863692/186751046-26767ad0-072b-424e-8d2a-b89b622f6bd0.png)
+
+8.jika sudah ada filenya lakukan perintah git add index.js lalu git status untuk melihat status yang siap di commit
+
+![nodejs git](https://user-images.githubusercontent.com/111863692/186751254-4cf24ebc-2f83-4dc0-81f8-1f4f25493b2c.png)
+
+9.lakukan perintah `git commit -m "git merge"` 
+
+![nodejsgit 2](https://user-images.githubusercontent.com/111863692/186751931-fbc6a5a8-89fb-4756-8f68-da20aaf1a219.png)
+
+10.setelah itu kita push dengan `git push nodejs staged`
+
+![nodejsgit4](https://user-images.githubusercontent.com/111863692/186752329-3f1671fb-28b3-43bc-a02a-6649f120938f.png)
+
+11. maka akan muncul di repository nodejs github
+
+![finalnodejsgit](https://user-images.githubusercontent.com/111863692/186752477-d7c79a67-3581-47d7-bf5c-644a352a5f0e.png)
+
+12.kembali ke menu repository node js di terminal tadi berikut cara membuat branch git `git branch development` `git branch production` `git 
+   branch staging` agar membuat 3 branch
+
+![maka akan terbuat 3 branch](https://user-images.githubusercontent.com/111863692/186753350-d58ad392-2efb-4dba-96b6-d4a35eb64d35.png)
+
+  
+13.setelah itu pindah branch menggunakan git checkout development
+
+14.untuk commitnya bisa menggunakan git
+
+ merge development agar merge dari branch staged sebelumnya lakukan pada tiap branch
+
+15. setelah itu lakukan perintah `git push ll -- golanggit agar push semua file yang siap bada tiap tiap branch
+
+![push sekaligus](https://user-images.githubusercontent.com/111863692/186755643-156052b2-6518-42cc-b88a-58f3e584d14a.png)
+
+1.cara hapus branch jika ada yang tidak di inginkan secara online
+
+  menggunakan perintah `git push (nama_repository) (nama_branch)
+
+![delete branch](https://user-images.githubusercontent.com/111863692/186754761-22cf9084-7720-4143-b3ee-f5ce4fbbd2ea.png)
+
+
 
