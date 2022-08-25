@@ -128,3 +128,31 @@ func main() {
 
 # Python
   Python adalah Python merupakan bahasa pemrograman tingkat tinggi yang diracik oleh Guido van Rossum.
+# cara menjalankan python3
+1.jalankan perintah `nano index.py`
+  masukkan code 
+
+from flask import Flask
+app = Flask(__name__)
+@app.route("/")
+def helloworld():
+    return "Hello World"
+if __name__ == "__main__":
+    app.run()
+
+![4](https://user-images.githubusercontent.com/111863692/186737930-d8a1ce63-457a-4f92-af56-6c34a0c3633f.png)
+
+2. jalankan aplikasi `python3 index.py` 
+
+![6](https://user-images.githubusercontent.com/111863692/186738030-b49f99d5-df13-42ef-a9a2-daea4a49521b.png)
+
+4.coba akses ke browser dan akses `localhost:5000`
+
+![final python](https://user-images.githubusercontent.com/111863692/186738518-d15793e5-b76e-41d0-921a-501d74de2d92.png)
+
+# cara menjalankan pm2
+ 1. gunakan perintah `pm2 start`
+ 2. gunakn pm2 list agar melihat daftar aplikasi yang sedang di monitor
+
+![2pm 2](https://user-images.githubusercontent.com/111863692/186739306-4168520a-bac0-4362-b84b-a7c4d5b5848d.png)
+
