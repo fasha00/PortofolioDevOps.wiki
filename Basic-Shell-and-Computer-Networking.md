@@ -37,10 +37,14 @@ Setup Computer Network merupakan cara seorang DevOps ataupun System Administrato
 
 ## cara Setup Computer Network
 1. gunakan perintah `sudo nano /etc/netplan/00-installer-config.yaml`
+
 2. maka akan muncul seperti berikut, di bagian address kalian bisa ganti ip kalian yang kalian mau jangan 
+
    lupa gateway juga mengikuti ip address setelah selesai ketik ctrl + s lalu ctrl + x
 
-![1](https://user-images.githubusercontent.com/111863692/186721033-92edd053-3d2b-4a75-80be-79f8a7c542fe.jpg)
+
+![1](https://user-images.githubusercontent.com/111863692/186802873-60f28d96-76ac-4dd6-be06-c2a25e7ee08c.jpg)
+
 
 3.lalu ketik perintah `sudo netplan apply` untuk mengkonfirmasi perubahan pada ip 
 
