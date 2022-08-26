@@ -56,39 +56,39 @@ git config --global user.email "your.github-user.email"
 
 ![gitremote1](https://user-images.githubusercontent.com/111863692/186750112-7a14cc42-d0f7-4277-aab8-190502d67a93.png)
 
-7.bisa tambahkan file yang telah di buat ke repositori (nama_repositori) 
+8.bisa tambahkan file yang telah di buat ke repositori (nama_repositori) 
 
 ![listnode](https://user-images.githubusercontent.com/111863692/186751046-26767ad0-072b-424e-8d2a-b89b622f6bd0.png)
 
-8.jika sudah ada filenya lakukan perintah git add (nama_file) lalu git status untuk melihat status yang siap di commit
+9.jika sudah ada filenya lakukan perintah git add (nama_file) lalu git status untuk melihat status yang siap di commit
 
 ![nodejs git](https://user-images.githubusercontent.com/111863692/186751254-4cf24ebc-2f83-4dc0-81f8-1f4f25493b2c.png)
 
-9.lakukan perintah `git commit -m "git merge"` 
+10.lakukan perintah `git commit -m "git merge"` 
 
 ![nodejsgit 2](https://user-images.githubusercontent.com/111863692/186751931-fbc6a5a8-89fb-4756-8f68-da20aaf1a219.png)
 
-10.setelah itu kita push dengan `git push (nama repository yang di sebelah kiri pada remote ssh) (nama_branch)`
+11.setelah itu kita push dengan `git push (nama repository yang di sebelah kiri pada remote ssh) (nama_branch)`
 
 ![nodejsgit4](https://user-images.githubusercontent.com/111863692/186752329-3f1671fb-28b3-43bc-a02a-6649f120938f.png)
 
-11. maka akan muncul file yang dicommit tadi ke repository github
+12.maka akan muncul file yang dicommit tadi ke repository github
 
 ![finalnodejsgit](https://user-images.githubusercontent.com/111863692/186752477-d7c79a67-3581-47d7-bf5c-644a352a5f0e.png)
 
-12.kembali ke menu repository node js di terminal tadi berikut cara membuat branch git `git branch development` `git branch production` 
+13.kembali ke menu repository node js di terminal tadi berikut cara membuat branch git `git branch development` `git branch production` 
    `git branch staging` agar membuat 3 branch
 
 ![maka akan terbuat 3 branch](https://user-images.githubusercontent.com/111863692/186753350-d58ad392-2efb-4dba-96b6-d4a35eb64d35.png)
 
-13.setelah itu pindah branch menggunakan git checkout development
+14.setelah itu pindah branch menggunakan git checkout development
 
-14.untuk commitnya bisa menggunakan git merge `(the name of the file you want to merge)`
+15.untuk commitnya bisa menggunakan git merge `(the name of the file you want to merge)`
 
    merge development agar merge dari branch staged sebelumnya lakukan pada tiap branch
 
-15. setelah itu lakukan perintah `git push all -- (nama repository yang di sebelah kiri pada remote ssh) untuk ceknya bisa pakai 
-    `git remote -v` 
+16.setelah itu lakukan perintah `git push all -- (nama repository yang di sebelah kiri pada remote ssh) untuk ceknya bisa pakai 
+   `git remote -v` 
 
     agar push semua file yang siap pada tiap tiap branch
  
