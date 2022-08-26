@@ -88,9 +88,8 @@ untuk yang baru awal memasukkan hanya akan muncul keterangan user.name dan user.
 
  merge development agar merge dari branch staged sebelumnya lakukan pada tiap branch
 
-15. setelah itu lakukan perintah `git push all -- (nama repository yang di sebelah kiri pada remote ssh) untuk ceknya bisa pakai git config 
-
-    git remote -v 
+15. setelah itu lakukan perintah `git push all -- (nama repository yang di sebelah kiri pada remote ssh) untuk ceknya bisa pakai 
+    `git remote -v` 
 
     agar push semua file yang siap pada tiap tiap branch
  
