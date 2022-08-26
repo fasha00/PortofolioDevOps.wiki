@@ -19,6 +19,35 @@ git config --global user.email "your.github-user.email"
 
   untuk yang baru awal memasukkan hanya akan muncul keterangan user.name dan user.email
 
+## memasukkan ssh key 
+
+  1.SSH key berguna untuk mengintegrasikan antara repository local anda dengan platform github. gunakan perintah `ssh-keygen`
+    nanti akan ada konfirmasi peletakkan ssh key dan memasukkan pass untuk ssh key tekan enter saja untuk peletakkan ssh key agar meletak 
+    sesuai default
+
+  2.Untuk lokasi SSH key yang sudah kalian generate tadi berada di .ssh/id_rsa.pub. Jika sudah lakukan copy pada SSH-key tersebut.
+
+    `cat .ssh/id_rsa.pub
+
+![ssh key](https://user-images.githubusercontent.com/111863692/186821455-cb0baa39-bf0e-4f61-b41a-bdbc28d06f2c.png)
+
+3.setting ssh key untuk git, masuk ke aplikasi/web github, pilih profile bagian kanan lalu pilih settings
+
+![ssh key 2](https://user-images.githubusercontent.com/111863692/186821583-40004d51-d809-4719-8b9f-5a1e67fc5421.png)
+
+4.lalu pilih menu SSH key ang GPG key, pilih new ssh key
+
+![ssh key 3](https://user-images.githubusercontent.com/111863692/186821700-81f12660-b7e8-4a73-a230-229338efee61.png)
+
+5.lalu paste ssh key yang kalian copy tadi, lalu pilih add ssh key
+
+![paste ssh key yang kalian copy tad](https://user-images.githubusercontent.com/111863692/186821846-8e35d0d0-deab-4019-ba2b-bf7acf056762.png)
+
+6.maka ssh key kalian sudah terintegrasi dengan github
+
+![ssh k4](https://user-images.githubusercontent.com/111863692/186822034-61adf8a3-8c60-4b17-b219-f0c597f8758e.png)
+
+
 # cara membuat repository, branch dan push masing masing aplikasi
 
   Repository adalah suatu penyimpanan file project.
@@ -26,7 +55,7 @@ git config --global user.email "your.github-user.email"
   dimana kamu bisa menyimpan apapun yang berkaitan dengan project kalian, seperti code, gambar, ataupun audio.
  
   repo sendiri bertempat di penyimpanan atau storage github atau repository local di komputer anda.
- 
+
 1.click new di bagian kiri
 
 ![1G](https://user-images.githubusercontent.com/111863692/186748350-11142e93-521b-456d-955a-53897f2e5dbf.png)
