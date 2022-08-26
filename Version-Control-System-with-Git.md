@@ -76,9 +76,8 @@ untuk yang baru awal memasukkan hanya akan muncul keterangan user.name dan user.
 
 ![finalnodejsgit](https://user-images.githubusercontent.com/111863692/186752477-d7c79a67-3581-47d7-bf5c-644a352a5f0e.png)
 
-12.kembali ke menu repository node js di terminal tadi berikut cara membuat branch git `git branch development` `git branch production` `git
- 
-   branch staging` agar membuat 3 branch
+12.kembali ke menu repository node js di terminal tadi berikut cara membuat branch git `git branch development` `git branch production` 
+   `git branch staging` agar membuat 3 branch
 
 ![maka akan terbuat 3 branch](https://user-images.githubusercontent.com/111863692/186753350-d58ad392-2efb-4dba-96b6-d4a35eb64d35.png)
 
