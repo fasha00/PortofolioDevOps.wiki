@@ -93,13 +93,13 @@ lalu masukkan perintah ` rm -rf /usr/local/go && tar -C /usr/local -xzf go1.16.5
 
 2.lalu jalankan `sudo nano .bashrc`
 
-![4](https://user-images.githubusercontent.com/111863692/186813019-8e06601d-8d05-4f5c-ad98-75fa3dc73a1c.png)
+![ayamsambal](https://user-images.githubusercontent.com/111863692/186817783-976cb804-5e4a-4e67-8260-ee7102c38914.png)
 
   bikin text `export PATH=$PATH:/usr/local/go/bin` di bagian paling bawah
  
 3.jika sudah coba verifikasi golang nya
 
-  `cek go version`
+  `go version`
 
 ![5 go](https://user-images.githubusercontent.com/111863692/186813223-5b79993f-39ce-4802-930f-60970d823668.png)
 
