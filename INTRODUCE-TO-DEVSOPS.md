@@ -8,7 +8,7 @@ Sesuai nama DevOps adalah Development dan Operation yang bertugas sebagai penghu
 plan(perencanaan) - code(membuat code/coding) -build(membuat aplikasi) - test(pengujian aplikasi yang telah di buat) - release(perilisan aplikasi jika sudah siap dan sesuai plan) - Deploy(mulai di jalankan di server) - operate(siap di gunakan untuk user/publik) - monitor(pemantauan oleh tim operasi terhadap aplikasi agar berjalan dengan lancar no error)
 
 # Operating System
-operating system adalah software yang dijalankan pada suatu device yang berguna sebagai penghubung antara software dan hardware agar end user bisa menggunakan device tersebut 
+operating system adalah software yang dijalankan pada suatu device yang berguna sebagai penghubung antara software dan hardware agar end user bisa menggunakan device tersebut, ada os 32 bit dan 64 bit
 
 # Virtualization
  Virtualization bertugas untuk membagi resource besar menjadi kecil seperti membagi server,ram,rom sesuai yang diinginkan di virtualization terdapat hypervisor yang berfungsi sebagai membuat dan menjalankan virtual machine
