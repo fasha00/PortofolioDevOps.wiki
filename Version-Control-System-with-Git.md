@@ -6,7 +6,9 @@ salah satu version control system yang memiliki fitur penyimpanan git tidak hany
 
 ## GIT config
 1.langkah ini awal yang di perlukan agar dapat terhubung ke akun kalian melalui terminal
+
 **!PASTIKAN KALIAN MEMASUKKAN AKUN GIT YANG SUDAH DI BUAT**
+
 git config --global user.name "your.github-user.name"
 
 git config --global user.email "your.github-user.email"
@@ -37,12 +39,15 @@ untuk yang baru awal memasukkan hanya akan muncul keterangan user.name dan user.
 
 ![3G](https://user-images.githubusercontent.com/111863692/186748813-fee5c603-6563-4048-829c-a837be4ba82c.png)
 
-4.lakukan inisiasi di terminal dengan code `git init nodejs`
+4.lakukan inisiasi di terminal dengan code `git init nama_repository`
 
 ![git init 11](https://user-images.githubusercontent.com/111863692/186750594-9d8efe4d-d690-4606-af0c-fad2685db9e6.png)
 
-5. agar repository terintergrasi dengan terminal linux harus add git remote pastikan ssh key linux sudah di buat dan di masukkan di setting git (masih di file nodejs)
+5. agar repository terintergrasi dengan terminal linux harus add git remote pastikan ssh key linux sudah di buat dan di masukkan di setting 
+   git (masih di file yang sudah di inisiasi tadi)
+
    copy link ssh
+
 ![make repo1](https://user-images.githubusercontent.com/111863692/186749162-bda51beb-655f-428d-bce4-04997c394145.png)
 
 6.setelah itu git remote add nodejs git@github.com:fasha00/nodejs.git
@@ -51,11 +56,11 @@ untuk yang baru awal memasukkan hanya akan muncul keterangan user.name dan user.
 
 ![gitremote1](https://user-images.githubusercontent.com/111863692/186750112-7a14cc42-d0f7-4277-aab8-190502d67a93.png)
 
-7.bisa tambahkan file nodejs yang telah di buat ke repositori nodejs 
+7.bisa tambahkan file yang telah di buat ke repositori (nama_repositori) 
 
 ![listnode](https://user-images.githubusercontent.com/111863692/186751046-26767ad0-072b-424e-8d2a-b89b622f6bd0.png)
 
-8.jika sudah ada filenya lakukan perintah git add index.js lalu git status untuk melihat status yang siap di commit
+8.jika sudah ada filenya lakukan perintah git add (nama_file) lalu git status untuk melihat status yang siap di commit
 
 ![nodejs git](https://user-images.githubusercontent.com/111863692/186751254-4cf24ebc-2f83-4dc0-81f8-1f4f25493b2c.png)
 
@@ -63,27 +68,32 @@ untuk yang baru awal memasukkan hanya akan muncul keterangan user.name dan user.
 
 ![nodejsgit 2](https://user-images.githubusercontent.com/111863692/186751931-fbc6a5a8-89fb-4756-8f68-da20aaf1a219.png)
 
-10.setelah itu kita push dengan `git push nodejs staged`
+10.setelah itu kita push dengan `git push (nama repository yang di sebelah kiri pada remote ssh) (nama_branch)`
 
 ![nodejsgit4](https://user-images.githubusercontent.com/111863692/186752329-3f1671fb-28b3-43bc-a02a-6649f120938f.png)
 
-11. maka akan muncul di repository nodejs github
+11. maka akan muncul file yang dicommit tadi ke repository github
 
 ![finalnodejsgit](https://user-images.githubusercontent.com/111863692/186752477-d7c79a67-3581-47d7-bf5c-644a352a5f0e.png)
 
-12.kembali ke menu repository node js di terminal tadi berikut cara membuat branch git `git branch development` `git branch production` `git 
+12.kembali ke menu repository node js di terminal tadi berikut cara membuat branch git `git branch development` `git branch production` `git
+ 
    branch staging` agar membuat 3 branch
 
 ![maka akan terbuat 3 branch](https://user-images.githubusercontent.com/111863692/186753350-d58ad392-2efb-4dba-96b6-d4a35eb64d35.png)
 
-  
 13.setelah itu pindah branch menggunakan git checkout development
 
 14.untuk commitnya bisa menggunakan git merge `(the name of the file you want to merge)`
 
  merge development agar merge dari branch staged sebelumnya lakukan pada tiap branch
 
-15. setelah itu lakukan perintah `git push all -- (nama repository yang di sebelah ssh) agar push semua file yang siap pada tiap tiap branch 
+15. setelah itu lakukan perintah `git push all -- (nama repository yang di sebelah kiri pada remote ssh) untuk ceknya bisa pakai git config 
+
+    git remote -v 
+
+    agar push semua file yang siap pada tiap tiap branch
+ 
     akan terpush
 
 ![push sekaligus](https://user-images.githubusercontent.com/111863692/186755643-156052b2-6518-42cc-b88a-58f3e584d14a.png)
