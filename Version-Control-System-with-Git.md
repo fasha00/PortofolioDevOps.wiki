@@ -65,11 +65,12 @@ salah satu version control system yang memiliki fitur penyimpanan git tidak hany
   
 13.setelah itu pindah branch menggunakan git checkout development
 
-14.untuk commitnya bisa menggunakan git
+14.untuk commitnya bisa menggunakan git merge `(the name of the file you want to merge)`
 
  merge development agar merge dari branch staged sebelumnya lakukan pada tiap branch
 
-15. setelah itu lakukan perintah `git push all -- golanggit agar push semua file yang siap bada tiap tiap branch
+15. setelah itu lakukan perintah `git push all -- (nama repository yang di sebelah ssh) agar push semua file yang siap pada tiap tiap branch 
+    akan terpush
 
 ![push sekaligus](https://user-images.githubusercontent.com/111863692/186755643-156052b2-6518-42cc-b88a-58f3e584d14a.png)
 
