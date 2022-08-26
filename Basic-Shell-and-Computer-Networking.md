@@ -40,7 +40,7 @@ Setup Computer Network merupakan cara seorang DevOps ataupun System Administrato
 
 2. maka akan muncul seperti berikut, di bagian address kalian bisa ganti ip kalian yang kalian mau jangan 
 
-   lupa gateway juga mengikuti ip address setelah selesai ketik ctrl + s lalu ctrl + x
+   lupa gateway juga disesuaikan setelah selesai ketik ctrl + s lalu ctrl + x
 
 
 ![1](https://user-images.githubusercontent.com/111863692/186802873-60f28d96-76ac-4dd6-be06-c2a25e7ee08c.jpg)
@@ -95,7 +95,7 @@ menggunakan perintah
 
 ![7](https://user-images.githubusercontent.com/111863692/186726002-70b883c0-d29b-47a8-a401-e753d5d7bbf4.jpg)
 
-9.cek ip kalian `hostname ip-a` maka akan tertera ip kalian lalu
+9.cek ip kalian `hostname -I` maka akan tertera ip kalian lalu
 
 ![8](https://user-images.githubusercontent.com/111863692/186726226-db74768c-89c9-46ea-8279-c8deced3e529.jpg)
 
