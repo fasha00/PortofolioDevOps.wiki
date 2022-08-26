@@ -196,3 +196,14 @@ if __name__ == "__main__":
 
 ![2pm 2](https://user-images.githubusercontent.com/111863692/186739306-4168520a-bac0-4362-b84b-a7c4d5b5848d.png)
 
+3.berikut perintah tambahan 
+
+$ pm2 stop     <app_name|namespace|id|'all'|json_conf>
+
+$ pm2 restart  <app_name|namespace|id|'all'|json_conf>
+
+$ pm2 delete   <app_name|namespace|id|'all'|json_conf>
+
+
+
+
