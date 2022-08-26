@@ -4,7 +4,38 @@ Application adalah sebuah perangkat lunak komputer yang melakukan fungsi spesifi
 # NodeJs
 NodeJs adalah runtime untuk lingkungan JavaScript di luar peramban web yang dibangun di atas mesin JavaScript V8.
 
-# cara menjalankan Nodejs
+## install nodejs
+1.install dulu Nodejsnya `curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.38.0/install.sh | bash`
+
+![instal node](https://user-images.githubusercontent.com/111863692/186810392-4721bc9c-acd8-4fb1-8bf6-3c36efd5c66f.png)
+
+2.di sini kita akan menggunakan NVM(Node Version Manager) agar bisa memakai lebih dari 1 versi nodejs
+
+  jika belum terintsall bisa install menggunakan `nvm install 16` `nvm use 14` untuk mengganti node versi 14
+
+ ![instal node 2](https://user-images.githubusercontent.com/111863692/186810756-a217aa53-3106-43df-9f0b-58353ebe90c7.png)
+
+  setelah itu `exec bash`
+
+  cek versinya `node -v` `nvm -v`
+
+ ![cek nvm](https://user-images.githubusercontent.com/111863692/186811219-b80bfcd4-d943-4efa-9d0e-9b29fac98eb0.png)
+
+3.Selanjutnya kita akan menjalankan perintah npm init gunanya untuk mengisiasi project, Hasil dari kalian menjalankan perintah akan membuat 
+  file baru dengan nama package.json, package.json ini berisikan isi informasi dari aplikasi yang akan kalian buat.
+  
+  `npm init -y`
+
+![npm init](https://user-images.githubusercontent.com/111863692/186811493-52535664-4718-4f29-8e78-233059835206.png)
+
+4.selanjutnya install framework nodejs untuk membantu tahap pengembangan aplikasi back end, untuk membantu tahap pengembangan aplikasi back 
+  end.
+
+  `npm install express --save` 
+  
+![npm install express](https://user-images.githubusercontent.com/111863692/186811823-0a6a8ac8-b574-4568-989b-aef7111b363a.png)
+
+## cara menjalankan Nodejs
 
 1.jalankan perintah `nano index.js`
  
@@ -40,7 +71,7 @@ app.listen(port, () => {
 
 4.sekarang kita aka nmenggunakan local tunnel untuk nodejs
  
- hanya perlu lakukan perintah `lt --port 3000` 
+  hanya perlu lakukan perintah `lt --port 3000` 
 
 ![next level js](https://user-images.githubusercontent.com/111863692/186731349-bd467753-9732-41ba-a94c-1a4af2724cd8.png)
 
@@ -51,7 +82,28 @@ app.listen(port, () => {
 ![9](https://user-images.githubusercontent.com/111863692/186731433-e265002c-35d8-487c-8cb2-aa474be1efe4.png)
 
 # Golang
-# cara menjalankan Golang
+
+## cara install golang
+
+1.sudo apt install golang-go
+
+![0 5](https://user-images.githubusercontent.com/111863692/186812478-f28c63d3-e05d-44c0-8483-e509b6618141.png)
+
+lalu masukkan perintah ` rm -rf /usr/local/go && tar -C /usr/local -xzf go1.16.5.linux-amd64.tar.gz && exit`
+
+2.lalu jalankan `sudo nano .bashrc`
+
+![4](https://user-images.githubusercontent.com/111863692/186813019-8e06601d-8d05-4f5c-ad98-75fa3dc73a1c.png)
+
+  bikin text `export PATH=$PATH:/usr/local/go/bin` di bagian paling bawah
+ 
+3.jika sudah coba verifikasi golang nya
+
+  `cek go version`
+
+![5 go](https://user-images.githubusercontent.com/111863692/186813223-5b79993f-39ce-4802-930f-60970d823668.png)
+
+## cara menjalankan nano
 
 1. jalankan perintah `nano index.go`
  
@@ -159,7 +211,24 @@ func main() {
 # Python
   Python adalah Python merupakan bahasa pemrograman tingkat tinggi yang diracik oleh Guido van Rossum.
 
+## cara install python3
+1. `sudo apt update; sudo apt upgrade1` biasanya pyhton sudah terinstall di linux dan distro lainnya
+2. cek pyhton3 version `python3 -v`
+3. Sekarang kita install package manager dari python3. Kalian dapat menggunakan perintah berikut ini.
+   `sudo apt install python3-pip`
+
+![2](https://user-images.githubusercontent.com/111863692/186813748-baaedbf5-b5d9-451b-b83e-c06b0ca5b639.png)
+
+
+4.lakukan `pip install flask`
+
+![3](https://user-images.githubusercontent.com/111863692/186813842-ea1de460-ed94-4932-a73b-392882209855.png)
+
+PIP adalah sebuah package management system yang biasa digunakan untuk mengatur dan menginstall package yang berisi modul-modul Python. 
+PIP digunakan untuk menginstall Flask karena Flask ditulis dan dikembangkan dengan bahasa dan modul-modul pemrograman Python.
+
 # cara menjalankan python3
+
 1.jalankan perintah `nano index.py`
 
   masukkan code 
