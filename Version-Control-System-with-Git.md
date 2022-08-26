@@ -4,6 +4,19 @@
 # GIT
 salah satu version control system yang memiliki fitur penyimpanan git tidak hanya berada dalam satu tempat saja. Tetapi semua orang yang terlibat dalam pengkodean proyek akan menyimpan database git, sehingga akan memudahkan dalam mengelola proyek baik offline maupun online
 
+## GIT config
+1.langkah ini awal yang di perlukan agar dapat terhubung ke akun kalian melalui terminal
+**!PASTIKAN KALIAN MEMASUKKAN AKUN GIT YANG SUDAH DI BUAT**
+git config --global user.name "your.github-user.name"
+
+git config --global user.email "your.github-user.email"
+
+2.maka akan muncul seperti ini
+
+![akan muncul 2 baris seperti di atas user](https://user-images.githubusercontent.com/111863692/186808138-84a1f9ef-3f5f-4653-bb33-9d9c8af1e0fa.png)
+
+untuk yang baru awal memasukkan hanya akan muncul keterangan user.name dan user.email
+
 # cara membuat repository, branch dan push masing masing aplikasi
 
   Repository adalah suatu penyimpanan file project.
@@ -13,6 +26,7 @@ salah satu version control system yang memiliki fitur penyimpanan git tidak hany
   repo sendiri bertempat di penyimpanan atau storage github atau repository local di komputer anda.
  
 1.click new di bagian kiri
+
 ![1G](https://user-images.githubusercontent.com/111863692/186748350-11142e93-521b-456d-955a-53897f2e5dbf.png)
 
 2.setelah itu masukkan nama repositori, tentukan deskripsi (optional) dan visibility
