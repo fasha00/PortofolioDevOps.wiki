@@ -227,7 +227,7 @@ func main() {
 PIP adalah sebuah package management system yang biasa digunakan untuk mengatur dan menginstall package yang berisi modul-modul Python. 
 PIP digunakan untuk menginstall Flask karena Flask ditulis dan dikembangkan dengan bahasa dan modul-modul pemrograman Python.
 
-# cara menjalankan python3
+## cara menjalankan python3
 
 1.jalankan perintah `nano index.py`
 
