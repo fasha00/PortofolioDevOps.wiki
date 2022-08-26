@@ -119,9 +119,7 @@ git config --global user.email "your.github-user.email"
 16.setelah itu lakukan perintah `git push all -- (nama repository yang di sebelah kiri pada remote ssh) untuk ceknya bisa pakai 
    `git remote -v` 
 
-    agar push semua file yang siap pada tiap tiap branch
- 
-    akan terpush
+    agar push semua file yang siap pada tiap tiap branch akan terpush
 
 ![push sekaligus](https://user-images.githubusercontent.com/111863692/186755643-156052b2-6518-42cc-b88a-58f3e584d14a.png)
 
