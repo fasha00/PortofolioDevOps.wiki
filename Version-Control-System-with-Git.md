@@ -17,7 +17,7 @@ git config --global user.email "your.github-user.email"
 
 ![akan muncul 2 baris seperti di atas user](https://user-images.githubusercontent.com/111863692/186808138-84a1f9ef-3f5f-4653-bb33-9d9c8af1e0fa.png)
 
-untuk yang baru awal memasukkan hanya akan muncul keterangan user.name dan user.email
+  untuk yang baru awal memasukkan hanya akan muncul keterangan user.name dan user.email
 
 # cara membuat repository, branch dan push masing masing aplikasi
 
@@ -85,7 +85,7 @@ untuk yang baru awal memasukkan hanya akan muncul keterangan user.name dan user.
 
 14.untuk commitnya bisa menggunakan git merge `(the name of the file you want to merge)`
 
- merge development agar merge dari branch staged sebelumnya lakukan pada tiap branch
+   merge development agar merge dari branch staged sebelumnya lakukan pada tiap branch
 
 15. setelah itu lakukan perintah `git push all -- (nama repository yang di sebelah kiri pada remote ssh) untuk ceknya bisa pakai 
     `git remote -v` 
