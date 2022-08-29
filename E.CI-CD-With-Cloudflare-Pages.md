@@ -7,6 +7,22 @@ CI:Continuous Integration gunanya untuk melakukan pekerjaan otomatis dalam menja
 
 CD:Continuous Delpoyment  adalah perilisan aplikasi ke server agar siap digunakan oleh user public
 
+![ci-cd-diagram](https://user-images.githubusercontent.com/111863692/187205709-8ba6ef1c-55b8-4ea2-8238-217a53b2c69c.png)
+
+## fork reopsitori
+
+1.pilih repositori yang ingin difork,lalu click forkd dibagian kanan atas
+
+![fork1](https://user-images.githubusercontent.com/111863692/187206243-6978ce99-9d02-40d3-aa3f-28ba93ac71cb.png)
+
+2.setelah itu click create fork
+
+![fork2](https://user-images.githubusercontent.com/111863692/187206518-a22fe0c7-dce7-447c-84dc-bd61636998aa.png)
+
+3.maka bisa dilihat kiri atas repositori yang difork telah pindah ke akun git anda
+
+![fork3](https://user-images.githubusercontent.com/111863692/187206663-56a7ea59-67e4-4a94-a43e-9c48e5fcfe55.png)
+
 ## Setup CI/CD sederhana
 
 1.masuk akun cloudflare yang telah dibuat lalu akan muncul menu awal seperti ini
