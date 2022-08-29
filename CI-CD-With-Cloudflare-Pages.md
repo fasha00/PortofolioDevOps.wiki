@@ -51,9 +51,8 @@ CD:Continuous Delpoyment  adalah perilisan aplikasi ke server agar siap digunaka
 
 ![cf11](https://user-images.githubusercontent.com/111863692/187139645-5c5c4b8b-4b8e-4a3c-859f-fe3a77e7036c.png)
 
-10.berikut kita akan mencoba bagaimana metode CI/CD itu bekerja, maka kita melakukan perubahan title di index.html menjadi wayshub-fasha 
-   
-   athaya pada repository aplikasi yang sudah di delpoy tadi, jangan lupa di save perubahannya
+10.berikut kita akan mencoba bagaimana metode CI/CD itu bekerja, maka kita melakukan perubahan title wayshub diindex.html menjadi wayshub- 
+   fasha athaya pada aplikasi yang sudah di delpoy tadi, jangan lupa di save perubahannya
 
 ![cf12](https://user-images.githubusercontent.com/111863692/187139981-b2f7657b-053b-405d-b41e-4512b7ba9e77.png)
 
@@ -61,7 +60,7 @@ CD:Continuous Delpoyment  adalah perilisan aplikasi ke server agar siap digunaka
 
 ![cf13](https://user-images.githubusercontent.com/111863692/187140172-76bfe9ca-7885-4600-9f15-a4598c73cb45.png)
 
-12.seperti tadi tunggu proses hingga selesai setelah selesai dan succes, masuk ke link yang sudah diberikan atau kalian bisa langsung 
+12.seperti tadi tunggu proses hingga selesai setelah selesai dan success, masuk ke link yang sudah diberikan atau kalian bisa langsung 
    refresh webpage pada link aplikasi yang telah dibuat sebelumnya
 
 ![cf14](https://user-images.githubusercontent.com/111863692/187140323-d273e64b-7cf3-4a3b-b036-e1ae58107554.png)
