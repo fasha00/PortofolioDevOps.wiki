@@ -9,7 +9,7 @@ CD:Continuous Delpoyment  adalah perilisan aplikasi ke server agar siap digunaka
 
 ![ci-cd-diagram](https://user-images.githubusercontent.com/111863692/187205709-8ba6ef1c-55b8-4ea2-8238-217a53b2c69c.png)
 
-## fork reopsitori
+## fork repositori
 
 1.pilih repositori yang ingin difork,lalu click forkd dibagian kanan atas
 
