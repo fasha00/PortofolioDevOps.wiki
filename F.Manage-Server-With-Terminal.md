@@ -71,5 +71,12 @@ kita lihat disini saya memilik file bernama lat dengan berisi text seperti di fo
 
 untuk mengambil isi dari file lat tersebut ke dalam file howtonano kita. 
 
-lakukan `ctrl + r`
+10.lakukan `ctrl + r` difile howtonano, lalu masukkan nama file yang ingin diambil kontennya setelah itu tekan enter 
+
+![textedit17](https://user-images.githubusercontent.com/111863692/187454510-8fceff4a-b8dd-4400-b302-c86f3da99258.png)
+
+11.maka isi konten dari file lat tadi akan masuk ke file howtonano, isi konten file yang diambil tidak akan kehilangan kontennya ini seperti 
+copy paste
+
+![textedit18](https://user-images.githubusercontent.com/111863692/187455153-10c743d0-023b-42c7-99c6-3f62e6ed035a.png)
 
