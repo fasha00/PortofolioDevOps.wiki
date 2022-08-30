@@ -82,7 +82,7 @@ copy paste
 
 ## Teks Manipulation
 
-### Cat
+## Cat
 Cat adalah salah satu perintah yang berfungsi untuk membuat daftar konten atau isi file pada standard output (sdout)
 
 1.cara melihat isi file menggunakan `cat (nama_file)`
