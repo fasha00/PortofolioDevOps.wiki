@@ -195,7 +195,7 @@ mengenal warna pada monitoring htop
            
            merah : sedang digunakan
 
-#Network firewall
+# Network firewall
 
 
 
