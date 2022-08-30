@@ -160,10 +160,40 @@ htop salah satu aplikasi monitoring yang sering digunakan, berikut cara mengguna
 
 ![htop](https://user-images.githubusercontent.com/111863692/187467526-25055a07-cbc0-45bc-8cd8-122d000d9ecf.png)
 
-pada gambar berikut 
+keterangan :
+1.di atas kiri ada angka 1,2,3,4 itu berarti jumlah core yang digunakan untuk mentenagai os anda
+2.Mem :jumlah ram yang digunakan 
+3.swp :swap memori berguna sebagai memori cadangan dengan cara kerja jika memori utama penuh maka 
 
+       penyimpanan akan beralih ke swap
 
+4.uptime : durasi device kalian telah terbangun/hidup
 
+![htop2](https://user-images.githubusercontent.com/111863692/187471702-6fe9a23a-9cbc-4dc6-ba3c-c4471914f235.png)
+
+mengenal warna pada monitoring htop
+
+1.cpu : 
+
+        biru : prioritas rendah(di pakai juga ga papa ga di pakai juga ga papa)
+
+        hijau : prioritas normal(sedang di pakai)
+
+        merah : menunjukkan kernel thread
+
+        aqua blue : menunjukkan proses virtualized
+
+2.memory :
+
+           hijau : sedang digunakan
+
+           biru  : menujukkan buffers pada page
+
+           orange : menunjukkan alokasi cache  
+             
+3.swap : 
+           
+           merah : sedang digunakan
 
 
 
