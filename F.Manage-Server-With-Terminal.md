@@ -98,7 +98,7 @@ Cat adalah salah satu perintah yang berfungsi untuk membuat daftar konten atau i
 
 ![Untitled](https://user-images.githubusercontent.com/111863692/187458922-8957c053-b558-489b-8eee-4ff5674ef01c.png)
 
-## sed
+### sed
 adalah singkatan dari stream editor. Gunanya untuk memanipulasi teks dasar pada file.
 
 1.berikut kita akan merubah kata dingin menjdi cool dengan perintah `sed -i 's/dingin/cool/g' hidup
@@ -109,7 +109,7 @@ adalah singkatan dari stream editor. Gunanya untuk memanipulasi teks dasar pada 
 
 ![sed2](https://user-images.githubusercontent.com/111863692/187461679-2c6ebe1e-5c48-48e2-a347-ab3e8f8415aa.png)
 
-## grep
+### grep
 Grep merupakan perintah untuk melakukan pencarian sebuah text dalam sebuah file yang telah dibuat
 
 1.gunakan perintah `cat (kata_yang_dicari) (nama_file)`
@@ -124,7 +124,7 @@ Grep merupakan perintah untuk melakukan pencarian sebuah text dalam sebuah file 
 
 ![grep3 (copy)](https://user-images.githubusercontent.com/111863692/187463391-7add2f76-1c25-47fd-90d4-53cb504d1ed3.png)
 
-## sort
+### sort
 untuk mengurutkan data secara ascending dan descending
 
 1.untuk mengurutkan data secara ascending gunakan `sort (nama_file)`
@@ -135,7 +135,7 @@ untuk mengurutkan data secara ascending dan descending
 
 ![sort2](https://user-images.githubusercontent.com/111863692/187464274-c3fe6a7c-4262-4ca2-bac5-ec0d86e160af.png)
 
-## echo
+### echo
 digunakan untuk mencetak string / pesan dari hasil perintah lain
 
 1.gunakan perintah `echo "sangat sangat" untuk mencetak string
