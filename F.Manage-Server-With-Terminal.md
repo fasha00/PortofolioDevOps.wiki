@@ -4,10 +4,10 @@ Terminal adalah sebuah command prompt atau shell dimana kita dapat mengontrol fi
 ## pentingnya belajar terminal
  karena Pada sistem operasi server berbasis unix/linux memiliki tampilan berbasis text, Sehingga memerlukan keahlian khusus untuk memanajemen server-server linux.
 
-## Bash
+# Bash
 adalah bahasa yang berjalan di atas kernel (linux / unix), yang berfungsi sebagai penerjemah antara user dan sistem operasi.
 
-## Text Editor
+# Text Editor
 
 1.biasanya text editor nano sudah terinsall secara default untuk ceknya lakukan perintah `nano --version`
 
@@ -80,7 +80,7 @@ copy paste
 
 ![textedit18](https://user-images.githubusercontent.com/111863692/187455153-10c743d0-023b-42c7-99c6-3f62e6ed035a.png)
 
-## Teks Manipulation
+# Teks Manipulation
 
 ### Cat
 Cat adalah salah satu perintah yang berfungsi untuk membuat daftar konten atau isi file pada standard output (sdout)
