@@ -97,12 +97,12 @@ server {
   
     location / { 
 
-             proxy_pass http://10.143.223.11:3000;
+             proxy_pass http://127.0.0.1:3000;
     }
 
 }
 
-![revprox5](https://user-images.githubusercontent.com/111863692/187738423-4804d994-2ae1-4c76-9ee7-8813b5f830cc.png)
+![revprox](https://user-images.githubusercontent.com/111863692/187761560-0c202592-ea77-4f4b-92a6-b29ca741c38e.png)
 
 simpan konfigurasi tersebut
 
