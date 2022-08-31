@@ -12,4 +12,4 @@ web server berfungsi menyediakan data sesuai request client agar mendapatkan kea
 dan juga Melakukan pemeriksaan terhadap sistem security yang berasal dari permintaan HTTP berdasarkan request client atau web browser.
 
 ## Instalasi Nginx dan Service Management
-1.
+1.lakukan
