@@ -270,9 +270,55 @@ udp singkatan dari user datagram protocol salah satu protocol yang menjadi lapis
 
 ![firewall16](https://user-images.githubusercontent.com/111863692/187603545-34bb6f14-fb0a-4519-b619-1727831fb7a8.png)
 
+# cara buat file bash sederhana dengan fungsi sebagai update dan upgrade sistem
 
+1.buat file dengang ekstensi .sh dengan perintah `touch (nama_file).sh` seperti contoh berikut 
 
+![make bash1](https://user-images.githubusercontent.com/111863692/187608413-2c89c60d-97da-47e7-9bcb-85ec63fb9769.png)
 
+![make bsh2](https://user-images.githubusercontent.com/111863692/187608419-3948e303-120f-4ae6-9570-525a6b251c40.png)
 
+2.masuk ke file yang telah dibuat `sudo nano updateandupgrade.sh`
 
+![updtupg5 new](https://user-images.githubusercontent.com/111863692/187608671-e5006e8d-ab4e-4dac-85d2-5bcf92849795.png)
+
+3.setelah masuk masukan perintah update dan upgrade ke file tersebut setelah selesai tekan `ctrl + x` y lalu enter
+
+![updtupg6](https://user-images.githubusercontent.com/111863692/187608696-d559aeac-f57d-409b-8f41-cabe2cc302d9.png)
+
+4.jalankan file tadi dengan perintah bash `sh updateandupgrade.sh`
+
+![updtupg7](https://user-images.githubusercontent.com/111863692/187608933-cbe18a3c-2b0c-4fa4-8383-ea9f6d074252.png)
+
+![updtupg9](https://user-images.githubusercontent.com/111863692/187609007-efe1692a-683d-4e03-b890-3bc8f9e24f77.png)
+
+# buat file bash sederhana untuk membuat firewall port 22 80 443
+
+1.buat file bashnya `touch (nama_file).sh`
+
+![mkbashf1](https://user-images.githubusercontent.com/111863692/187609396-d4d1bc38-e0f3-4af4-a4c5-2ccc1859d7e5.png)
+
+2.masuk ke dalam file dengan nano `sudo nano firewallport.sh` lalu masukkan perintah ufw allow ke port yang ingin diizinkan
+
+![bashf2](https://user-images.githubusercontent.com/111863692/187609609-85f432dd-c6a3-4eec-8a31-71833de75d75.png)
+
+3.lalu jalankan file bashnya dengan perintah `sh firewallport.sh`
+
+![mkbashf4](https://user-images.githubusercontent.com/111863692/187609848-b5ced380-151d-497f-bc8a-49004f13151b.png)
+
+maka akan muncul keterangan rule added berarti telah berhasil menjalankan file bash cek sudo ufw status untuk memastikan
+
+# buat 1 file bash yang berfungsi sebagai update,upgrade,mengizinkan port 22 80 443
+
+1.gunakan perintah `cat updateandupgrade.sh firewallport.sh > combine.sh` perintah tersebut untuk menggabungkan 2 isi konten file lalu membuat file baru dengan berisi konten yang digabung tadi
+
+![challange](https://user-images.githubusercontent.com/111863692/187610563-4bbae01b-f0bb-4a81-9dfb-f4b7bc0a8754.png)
+
+2.untuk memastikan apakah isi file telah sesuai gunakan `cat (nama_file)`
+
+![challange3](https://user-images.githubusercontent.com/111863692/187610770-e553707b-d0af-42a1-af4a-8364267c5c2b.png)
+
+3. lalu jalankan perintahnya dengan `sh combine.sh`
+
+![challange6](https://user-images.githubusercontent.com/111863692/187610921-4a6e518a-0488-47cc-8a47-40a8b314afe0.png)
 
