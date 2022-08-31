@@ -197,6 +197,75 @@ mengenal warna pada monitoring htop
 
 # Network firewall
 
+Firewall merupakan garis pertahanan pertama dalam menjaga keamanan jaringan komputer. Firewall menjadi bagian penting dari teknologi sistem keamanan
+
+tanpa firewall otomatis network kamu akan terbuka dan tentu saja sangat tidak aman sekali dan rawan di hack
+
+Network Firewall merupakan perintah yang dapat digunakan untuk mengamankan sebuah server.
+
+tools yang dapat digunakan :
+
+IPTables merupakan sebuah modul di linux yang memberikan dukungan langsung terhadap kernel untuk keamanan sistem serta beberapa keperluan
+jaringan. Iptables juga dapat digunakan untuk melakukan seleksi terhadap paket-paket yang datang baik itu output, input berdasarkan IP, port
+dan sebagainya.
+
+UFW (Uncomplicated Firewall) adalah salah satu fitur frontend iptables pada linux untuk mengkonfigurasi sistem firewall.
+
+## cara menggunakan ufw
+
+1.install ufw lakukan `sudo apt install ufw -y`
+
+![firewall](https://user-images.githubusercontent.com/111863692/187599109-18aec01a-d5ff-46b4-a8d0-9c3f8f376451.png)
+
+2.ufw deny incoming untuk mengeblock akses yang masuk `sudo ufw default deny incoming 
+
+![firewall2](https://user-images.githubusercontent.com/111863692/187599196-b5b8d2b4-f782-4711-a610-e5c8a18d49aa.png)
+
+untuk membuka akses yang keluar gunakan `sudo ufw default allow outgoing
+
+![firewall3](https://user-images.githubusercontent.com/111863692/187599341-f039f4a7-edcc-49b5-975d-497cc8ad9ce6.png)
+
+
+3.ufw app list untuk melihat aplikasi yang didukung oleh firewall `sudo ufw app list`
+
+![firewall4](https://user-images.githubusercontent.com/111863692/187599544-cd277c25-38b4-4359-9441-228baa522113.png)
+
+4.ufw allow agar menerima aplikasi dari luar ke dalam,port dan lain lain ke firewall `sudo ufw allow "apache"`
+
+![firewall5](https://user-images.githubusercontent.com/111863692/187599813-399a6245-e698-4dfc-a75f-01630367a988.png)
+
+5.ufw allow /tcp 
+
+TCP/IP adalah standar komunikasi data yang digunakan oleh komunitas internet dalam proses tukar-menukar data dari satu komputer ke komputer 
+lain di dalam jaringan Internet.
+
+`sudo ufw allow 22/tcp` membuka akses koneksi tcp ke port 22/
+
+![firewall7](https://user-images.githubusercontent.com/111863692/187600458-dc02cdf7-bcb3-4534-bc96-3f3ac4c6c803.png)
+
+6.ufw allow /udp
+udp singkatan dari user datagram protocol salah satu protocol yang menjadi lapisan transport TCP/IP sehingga mendukung atau memungkinkan terjadinya komunikasi tanpa adanya koneksi antar host jaringan yang menggunakan tcp
+
+`sudo ufw allow 22/udp` membuka akses koneksi udp port 22
+
+7.ufw deny untuk mengabaikan aplikasi atau port yang ingin masuk dengan perintah `sudo ufw deny 22 `
+
+![firewall9](https://user-images.githubusercontent.com/111863692/187602362-84a8cb98-360b-4e8e-acf4-076b6ca422c7.png)
+
+8.sudo ufw delete menghapus rule pada firewall contoh `sudo ufw delete deny 22`
+
+![firewall10](https://user-images.githubusercontent.com/111863692/187603048-b62b9194-64da-42db-bc7f-b94a5e9aa17f.png)
+
+9.untuk mengecek status pada ufw gunakan `sudo ufw verbose`
+
+![firewall12](https://user-images.githubusercontent.com/111863692/187603243-1c7d25a1-032d-4ccc-8b41-269cbfadde71.png)
+
+10.untuk mengaktifkan firewall gunakan `sudo ufw enable` gunakan `sudo ufw disable` untuk menonaktifkan
+
+![firewall15](https://user-images.githubusercontent.com/111863692/187603494-9725ae44-f29f-45ce-ba09-6dbc8a75bd9a.png)
+
+![firewall16](https://user-images.githubusercontent.com/111863692/187603545-34bb6f14-fb0a-4519-b619-1727831fb7a8.png)
+
 
 
 
