@@ -156,13 +156,17 @@ Monitoring merupakan aktivitas untuk melihat kinerja sistem secara realtime.
 htop salah satu aplikasi monitoring yang sering digunakan, berikut cara menggunakan htop
 
 1.instal terlebih dahulu htop menggunakan `sudo apt install htop -y`
+
 2.setelah terinstal gunakan perintah `htop` untuk masuk ke monitoring htopnya
 
 ![htop](https://user-images.githubusercontent.com/111863692/187467526-25055a07-cbc0-45bc-8cd8-122d000d9ecf.png)
 
 keterangan :
+
 1.di atas kiri ada angka 1,2,3,4 itu berarti jumlah core yang digunakan untuk mentenagai os anda
+
 2.Mem :jumlah ram yang digunakan 
+
 3.swp :swap memori berguna sebagai memori cadangan dengan cara kerja jika memori utama penuh maka 
 
        penyimpanan akan beralih ke swap
