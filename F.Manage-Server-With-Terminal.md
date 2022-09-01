@@ -173,6 +173,26 @@ keterangan :
 
 4.uptime : durasi device kalian telah terbangun/hidup
 
+5.Load average adalah beban rata rata pada server
+
+PID(Process ID) adalah nomor proses id setiap proses yang berjalan di linux.
+
+VIRT adalah memory yang terpakai.
+
+PRI (priority) adalah tingkat prioritas proses tersebut
+
+RES adalah memori fisik yang digunakan oleh proses
+
+SHR menampilkan Memori bersama yang digunakan proses.
+
+CPU menampilkan presentase CPU yang digunakan
+
+%MEM: Persentase RAM fisik yang digunakan oleh proses.
+
+TIME+: Waktu prosesor yang digunakan proses.
+
+Command adalah perintah apa yang sedang di jalankan.
+
 ![htop2](https://user-images.githubusercontent.com/111863692/187471702-6fe9a23a-9cbc-4dc6-ba3c-c4471914f235.png)
 
 mengenal warna pada monitoring htop
