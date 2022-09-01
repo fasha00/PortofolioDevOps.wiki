@@ -11,7 +11,11 @@ bisa dilihat seperti gambar berikut dari web browser yang digunakan client lalu 
 web server berfungsi menyediakan data sesuai request client agar mendapatkan keamanan sistem yang lancar 
 dan juga Melakukan pemeriksaan terhadap sistem security yang berasal dari permintaan HTTP berdasarkan request client atau web browser.
 
+## Service Management
+Systemd adalah standar manager sistem linux saat ini. Fungsinya memberikan sebuah metode untuk mengaktifkan system resources, daemons dan proses lainnya baik itu ketika booting maupun ketika sistem berjalan.
+
 ## Instalasi Nginx dan Service Management
+
 1.lakukan update dan upgrade terlebih dahulu `sudo apt update; sudo apt upgrade`
 
 ![webserver1](https://user-images.githubusercontent.com/111863692/187732627-e654e24e-b53c-44b6-9c18-de5ae0524c4e.png)
