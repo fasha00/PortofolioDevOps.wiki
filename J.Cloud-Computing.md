@@ -95,6 +95,39 @@ cloud computing yaitu mengakses server atau meremote secara virtual kita ga haru
 
 # melakukan reverse proxy dan setup domain menggunakan cloudflare
 
-1.buka cloudflare lalu pilih menu dns
+1.buka cloudflare lalu pilih menu dns, lalu pilih add record
+
+masukkan nama yang kalian inginkan lalu masukkan ip address server yang anda buat tadi di IDCH
+
+proxy status = fitur dari cloudflare agar memberikan jaringan Https untuk pengguna
+
+nonaktifkan proxy status karena aplikasi tadi berjalan secara http agar tidak terjadi kendala
+
+![buatcldflarenew](https://user-images.githubusercontent.com/111863692/188639891-717fa6ff-5781-4436-b28e-60761dc06d79.png)
+
+jika sudah click save
+
+![buatcldflare](https://user-images.githubusercontent.com/111863692/188640903-f7ae7783-40b8-498f-a5f7-fb0b0ecc112d.png)
+
+
+2.memasukkan API token ke server click profile di pojok kanan atats lalu pilih myprofil
+
+![token1](https://user-images.githubusercontent.com/111863692/188641440-b5093122-31da-4b77-a6ea-cd71c18b091f.png)
+
+3.pilih menu api tokens dan click view pada global api key di situ akan ada token yang harus kalian copy
+
+![token3](https://user-images.githubusercontent.com/111863692/188641670-01edf288-6025-44d6-981e-a8fd14d9ebcf.png)
+
+4.masuk ke server kalian, buat direktori baru 
+
+![fortoken](https://user-images.githubusercontent.com/111863692/188642560-63d2fbce-69af-4634-9114-1e4f94d08e1d.png)
+
+5.buat file untuk menampung token dan email `sudo nano (namafile)`
+
+![fortoken2](https://user-images.githubusercontent.com/111863692/188642732-67f5143c-2dba-4e4f-963a-ab43e3aa4203.png)
+
+![cldflareint](https://user-images.githubusercontent.com/111863692/188642848-64924d84-c32d-4ae6-a604-c6d018e10cc3.png)
+
+6.
 
 
