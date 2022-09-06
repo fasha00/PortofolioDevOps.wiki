@@ -1,0 +1,1 @@
+cloud computing sesuai nama yaitu mengakses server atau meremote secara virtual kita ga harus berada di lokasi tersebut untuk meremote server tersebut, digunakan untuk menyimpan data data pengguna server tersebut
