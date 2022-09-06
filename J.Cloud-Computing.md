@@ -36,4 +36,66 @@ cloud computing yaitu mengakses server atau meremote secara virtual kita ga haru
 
 ![cldhst9](https://user-images.githubusercontent.com/111863692/188631728-8fe2d724-c460-483f-b05d-4490af3afd2f.png)
 
+# deploy aplikasi dumbflix menggunakan pm2 di vm IDCH
+
+1.di sini saya mengclone aplikasi dari repositori dengan cara pilih code lalu copy linknya
+
+![cldhst10](https://user-images.githubusercontent.com/111863692/188633437-5dfeec28-6197-487d-906e-b1f28cbaf5ef.png)
+
+2.masuk ke vm idch yang sudah di buat lalu gunakan perintah `git clone https://github.com/dumbwaysdev/dumbflix-frontend.git` 
+
+![cldhst11](https://user-images.githubusercontent.com/111863692/188633826-373b48c4-ece5-4c49-a21c-409a4709fe54.png)
+
+3.melakukan instalasi nodejs untuk aplikasi tersebut gunakan perintah `curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.38.0/install.sh | bash` untuk install enginenya 
+
+![cldhst17](https://user-images.githubusercontent.com/111863692/188635040-ead4ded7-8c5b-435a-917d-8fd9c24d5325.png)
+
+4.lalu exec bash, cek apakah nvm berhasil terinstall `nvm -v`
+
+![cldhst18](https://user-images.githubusercontent.com/111863692/188634958-ddcd10b4-acad-45d5-bb2b-76c8d04b539b.png)
+
+5.lakukan nvm install 16 untuk install nodejs versi 16
+
+![cldhst19](https://user-images.githubusercontent.com/111863692/188635213-cf19d6ec-2382-4824-92c6-0c1ab2be7d19.png)
+
+6.setelah selesai masuk ke file aplikasi tadi lalu jalankan perintah `npm install` 
+
+![cldhst120](https://user-images.githubusercontent.com/111863692/188635843-e401eac3-41b9-4b5f-ac9f-3ebd6f6d571b.png)
+
+7.sekarang kita akan install pm2 `npm install pm2 -g
+
+![cldhst24](https://user-images.githubusercontent.com/111863692/188636176-5d4ad54a-0845-4d47-ba5d-c47243bc59b8.png)
+
+8.lalu jalankan perintah `pm2 init simple` untuk membuat file ecosystem.config.js secara simple
+
+![cldhst24 5](https://user-images.githubusercontent.com/111863692/188636415-a9d04c12-ba3d-47bd-9fe4-3c1ba2eebee8.png)
+
+![cldhst25](https://user-images.githubusercontent.com/111863692/188636604-60356c20-a4b9-4cf0-9181-67054babf9b4.png)
+
+9.lalu kita masuk ke file tersebut `sudo nano ecosystem.config.js` isi script menjadi npm start 
+
+  ket : name untuk menampilkan nama program yang di tampilkan pada pm2 nanti
+
+        script perintah untuk menjalankan aplikasi tersebut
+
+![cldhst25 5](https://user-images.githubusercontent.com/111863692/188636927-7446d694-7ef1-46aa-b9e3-6b8c23294da6.png)
+
+10.lalu jalankan `pm2 start ecosystem.config.js`
+
+![cldhst26](https://user-images.githubusercontent.com/111863692/188637258-c5588aeb-6eea-4fbc-9afc-b76bc0fbbd16.png)
+
+11.masukkan ip kalian beserta portnya, maka aplikasi tersebut akan berjalan secara daemon 
+
+![cldhst27](https://user-images.githubusercontent.com/111863692/188637500-b5d10e5d-4313-49ff-a269-6c93055eed7c.png)
+
+12.untuk menghentikkan aplikasi bisa gunakan `pm2 stop (name)`
+
+![pm2bonus](https://user-images.githubusercontent.com/111863692/188637700-0d612670-3a71-4099-88ef-f88801715b12.png)
+
+![pm2bonus2](https://user-images.githubusercontent.com/111863692/188637728-1234d9c7-8412-4933-ada4-a48922374a12.png)
+
+# melakukan reverse proxy dan setup domain menggunakan cloudflare
+
+1.buka cloudflare lalu pilih menu dns
+
 
