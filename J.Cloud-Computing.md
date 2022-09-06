@@ -128,6 +128,46 @@ jika sudah click save
 
 ![cldflareint](https://user-images.githubusercontent.com/111863692/188642848-64924d84-c32d-4ae6-a604-c6d018e10cc3.png)
 
-6.
+6.sekarang kembali ke menu awal server lalu kita lakukan install nginx `sudo apt install nginx`
 
+![cldhst13](https://user-images.githubusercontent.com/111863692/188643491-cbe8827c-8b35-4613-ad8c-dac2afe878f6.png)
 
+7.setelah sudah masuk ke `cd /etc/nginx` buat folder `sudo mkdir (namafolder)` 
+
+![idchrevprox1](https://user-images.githubusercontent.com/111863692/188643765-6d573ffc-0b54-4c35-ad88-a7cf2fb1a682.png)
+
+8.masuk ke folder yang sudah dibuat tadi lalu buat file untuk reverse proxynya 
+
+![idchrevprox2](https://user-images.githubusercontent.com/111863692/188644123-b525e0a3-9087-420c-a461-e0d271033214.png)
+
+9.masukkan konfigurasi reverse proxynya untuk **nama domain** masukkan yang sesuai di cloudflare tadi untuk **server** masukkan ip server kalian setelah selesai save lalu keluar
+
+![idchcloudflare1](https://user-images.githubusercontent.com/111863692/188644302-352d9796-f580-4c2d-8f76-8eb63c4e5587.png)
+
+10.kembali ke folder /etc/nginx lalu buka file nginx.conf
+
+![idchrevprox4](https://user-images.githubusercontent.com/111863692/188644668-cd91e261-9832-44b4-9d34-0026735096c6.png)
+
+11.lakukan include agr file reverse proxy yang dibuat terbaca oleh nginx
+
+![idchrevprox5](https://user-images.githubusercontent.com/111863692/188644864-7fe1e929-5cae-4238-90af-14f08c06dc4c.png)
+
+setelah selesai save dan keluar
+
+12.lakukan pengecekkan apakah terjadi error atau tidak pada syntax nginx `sudo nginx -t` jika tidak ada error lakukan restart systemctl 
+
+![idchrevprox6](https://user-images.githubusercontent.com/111863692/188645091-e62b164c-67bb-470a-927b-c088b45febf0.png)
+
+13.buka web browser kalian masukkan domain kalian yang sudah di konfigurasi 
+
+![pakai dns cldflare](https://user-images.githubusercontent.com/111863692/188645301-eb510c97-7bdc-4e67-9c57-e55132cd2b2b.png)
+
+jika muncul seperti berikut maka konfigurasi telah berhasil dilakukan
+
+14.sekarang kita akan menjalankan aplikasi kita,masuk ke folder dumbflix jalankan `pm2 start ecosystem.config.js` untuk menjalankan secara daemon
+
+![jalankanapp](https://user-images.githubusercontent.com/111863692/188645857-b7c898ae-c7af-4399-bfdd-631446a83078.png)
+
+15.lalu buka browser kalian masukkan nama domain yang sudah di konfigurasi pada nginx
+
+![final cloudflare](https://user-images.githubusercontent.com/111863692/188646100-33d2e215-210c-41db-ba0b-dc95211f66f7.png)
