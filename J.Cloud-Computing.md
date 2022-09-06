@@ -62,7 +62,7 @@ cloud computing yaitu mengakses server atau meremote secara virtual kita ga haru
 
 ![cldhst120](https://user-images.githubusercontent.com/111863692/188635843-e401eac3-41b9-4b5f-ac9f-3ebd6f6d571b.png)
 
-7.sekarang kita akan install pm2 `npm install pm2 -g
+7.sekarang kita akan install pm2 `npm install pm2 -g`
 
 ![cldhst24](https://user-images.githubusercontent.com/111863692/188636176-5d4ad54a-0845-4d47-ba5d-c47243bc59b8.png)
 
@@ -74,9 +74,8 @@ cloud computing yaitu mengakses server atau meremote secara virtual kita ga haru
 
 9.lalu kita masuk ke file tersebut `sudo nano ecosystem.config.js` isi script menjadi npm start 
 
-  ket : name untuk menampilkan nama program yang di tampilkan pada pm2 nanti
-
-        script perintah untuk menjalankan aplikasi tersebut
+  ket : **name** untuk menampilkan nama program yang di tampilkan pada pm2 nanti
+        **script** perintah untuk menjalankan aplikasi tersebut
 
 ![cldhst25 5](https://user-images.githubusercontent.com/111863692/188636927-7446d694-7ef1-46aa-b9e3-6b8c23294da6.png)
 
