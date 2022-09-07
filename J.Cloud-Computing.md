@@ -101,18 +101,15 @@ masukkan nama yang kalian inginkan lalu masukkan ip address server yang anda bua
 
 proxy status = fitur dari cloudflare agar memberikan jaringan Https untuk pengguna
 
-nonaktifkan proxy status karena aplikasi tadi berjalan secara http agar tidak terjadi kendala
-
-![buatcldflarenew](https://user-images.githubusercontent.com/111863692/188639891-717fa6ff-5781-4436-b28e-60761dc06d79.png)
+![new dns](https://user-images.githubusercontent.com/111863692/188794486-bed47419-c905-4d39-884f-66f929ef5419.png)
 
 jika sudah click save
 
-![buatcldflare](https://user-images.githubusercontent.com/111863692/188640903-f7ae7783-40b8-498f-a5f7-fb0b0ecc112d.png)
-
+![newpdns2](https://user-images.githubusercontent.com/111863692/188794718-a9d2021d-561a-49cb-b60e-92fa6c1c7527.png)
 
 2.memasukkan API token ke server click profile di pojok kanan atats lalu pilih myprofil
 
-![token1](https://user-images.githubusercontent.com/111863692/188641440-b5093122-31da-4b77-a6ea-cd71c18b091f.png)
+![newdns3](https://user-images.githubusercontent.com/111863692/188794734-210cd3bf-6dc9-4391-a250-4c068f4fe8f7.png)
 
 3.pilih menu api tokens dan click view pada global api key di situ akan ada token yang harus kalian copy
 
