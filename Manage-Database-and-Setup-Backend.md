@@ -4,7 +4,7 @@ SSH adalah sebuah protokol administrasi yang memungkinkan user untuk mengakses d
 
 ## cara setup ssh key antar server
 
-1.copy file ssh key yang sudah di generate di server 1 lalu paste ke server 2 dengan cara `scp .ssh/* username@ipaddress:~/ .ssh nanti
+1.copy file ssh key yang sudah di generate di server 1 lalu paste ke server 2 dengan cara `scp .ssh/* username@ipaddress:~/ .ssh
 
 ![scp1](https://user-images.githubusercontent.com/111863692/189035296-52520484-b569-4289-936f-a152e55eaf0c.png)
 
