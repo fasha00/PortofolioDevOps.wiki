@@ -100,7 +100,7 @@ ubah ip pada bind address dan dibawahnya menjadi 0.0.0.0
 
 ![mysql140](https://user-images.githubusercontent.com/111863692/189069620-c090b566-b6e3-4da7-9653-ad1834b26bf7.png)
 
-5.untuk melihat database tanpa harus masuk ke database gunakan sudo mysqladmin -p -u fasha version
+5.untuk melihat database tanpa harus masuk ke database gunakan `sudo mysqladmin -p -u fasha version`
 
 ![databasescreen](https://user-images.githubusercontent.com/111863692/189086377-57c65437-0634-4724-8516-ec6d22f18244.png)
 
@@ -185,3 +185,25 @@ di sini certbot akan meminta email agar certbot bisa mengirimkan informasi ke em
 2.ganti nama domain backend kamu pada base url tersebut
 
 ![apiconfig](https://user-images.githubusercontent.com/111863692/189084477-9e4d98a4-9b91-4025-8136-2ddfa61d7465.png)
+
+
+
+challange certbot
+1.install certbot terlebih dahulu jika sudah  lakuka confirm plugin containment level
+
+  `sudo snap set certbot trust-plugin-with-root=ok`
+
+ disini saya akan menggunakan dns plugin cloudflare  `sudo snap install certbot-dns-cloudflare`
+
+![challnge0](https://user-images.githubusercontent.com/111863692/189094338-bb56f1ff-ecec-4349-8095-f169f96ead38.png)
+
+2.lalu masukkan api token ke server kamu seperti kemarin, jika sudah lakukan
+
+3.certbot certonly \
+  --dns-cloudflare \
+  --dns-cloudflare-credentials ~/.secrets/certbot/cloudflare.ini \
+  -d nama domain kamu
+
+![challnge2](https://user-images.githubusercontent.com/111863692/189095164-c44064ad-f58b-4055-8f08-481e94c4c5a5.png)
+
+nanti cerbot akan meminta konfirmasi pergantian certbot jika sudah ada
