@@ -94,48 +94,79 @@ ubah ip pada bind address dan dibawahnya menjadi 0.0.0.0
 
 4.lalu restart mysql agar perubahan terkonfirmasi 
 
-![Uploading mysql140.png…]()
+![mysql140](https://user-images.githubusercontent.com/111863692/189069620-c090b566-b6e3-4da7-9653-ad1834b26bf7.png)
 
 ## setup app backend
 
-1.
+1.install app dumbflix-backend terlebih dahulu `git clone https://github.com/dumbwaysdev/dumbflix-backend.git` 
 
+![installbckend1](https://user-images.githubusercontent.com/111863692/189072320-d956c533-0e9d-4952-9de7-8f5221efb46d.png)
 
+2.install engine untuk install nodejs 10, jika sudah jalankan `nvm i 10` lalu `nvm use 10` lalu `npm install` di folder backend
 
+![setupbackend9](https://user-images.githubusercontent.com/111863692/189072979-c96de210-ea49-4b50-a0b0-6054a014c7d0.png)
 
+3.lalu masuk ke file config.json `sudo nano config/config.json` 
 
+  ubah ketentuan development sesuai database server kamu
+ 
+host untuk ip pada database kamu
 
+![setupbackend2](https://user-images.githubusercontent.com/111863692/189074283-2f24ae38-5d02-4ca5-a824-8277c50520fe.png)
 
+4.balik ke folder dumbflix-backend lalu jalankan `npm install  -g sequelize-cli `
 
+![backend1 1](https://user-images.githubusercontent.com/111863692/189075576-04519cba-64cf-4451-aa0d-660b3c47ae97.png)
 
+5.jika sudah jalankan `squelize db:create` lalu jalankan `sequelize db:migrate`
 
+![backend1 2](https://user-images.githubusercontent.com/111863692/189075910-11a360c4-9610-4db5-b3d6-6a807535200e.png)
 
+6.lalu cek di mysql apakah sudah terimigrasi `mysql -u user -p` `SHOW DATABASES;` 
 
+![backend5](https://user-images.githubusercontent.com/111863692/189076144-7b8a6130-b6ec-45e2-9763-a310d1b719ea.png)
 
+## reverse proxy pada backend
 
+1.buat domain di cloudflare 
 
+![backendnew3](https://user-images.githubusercontent.com/111863692/189077228-17e27d2c-42c5-4b04-b373-c22c4d421a08.png)
 
+2.buat konfigurasi reverse proxy baru untuk backend 
 
+![backendnew1](https://user-images.githubusercontent.com/111863692/189077743-4bf93cb8-1aa5-4e28-86e4-577941c26259.png)
 
+masukkan domain dan ip sesuai di serverbackend dan sesuai cloudflare, jika sudah save lalu keluar
 
+coba jalankan backendnya dengan `npm start`
 
+![backend npm start](https://user-images.githubusercontent.com/111863692/189078441-d1f17f2b-54db-433e-b63e-90c270ed7c5a.png)
 
+lalu masuk domain yang sudah di konfigurasi tadi
 
+![backendnew2](https://user-images.githubusercontent.com/111863692/189077954-1dbaef6b-c379-4a8d-b02d-2dbf211842ae.png)
 
+## gunakan certbot untuk domain backend
 
+1. install snapd terlebih dahulu `sudo snap install core; sudo snap refresh core`
+   
+![certbot1](https://user-images.githubusercontent.com/111863692/189080545-9996a855-b012-4c54-ace5-820eed8ae7d4.png)
 
+2.lalu install cerbot sudo snap install --classic certbot
 
+![certbot3](https://user-images.githubusercontent.com/111863692/189080759-7d65dbed-335a-4510-99be-d9fe3546ea4a.png)
 
+3.sudo ln -s /snap/bin/certbot /usr/bin/certbot untuk memastikan perintah certbot bisa di jalankan
 
+4.jika sudah jalankan `sudo certbot --nginx`
 
+![certbotnew1](https://user-images.githubusercontent.com/111863692/189081395-30213fc2-291a-4431-84fa-7974dd5fc6a8.png)
 
+di sini certbot akan meminta email agar certbot bisa mengirimkan informasi ke email, dan juga certbot akan meminta persetujuan 
 
+5.jika sudah selesai untuk memastikan apakah telah berhasil pergi ke domain kamu jika tanda di kiri sudah terkunci berarti certbot telah bekerja
 
-
-
-
-
-
+![certbotconfirm](https://user-images.githubusercontent.com/111863692/189082448-47ca781e-cccd-4a8d-8e1e-b459bb748e75.png)
 
 
 
