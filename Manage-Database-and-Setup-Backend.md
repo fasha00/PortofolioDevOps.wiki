@@ -198,8 +198,7 @@ challange certbot
 ![challnge0](https://user-images.githubusercontent.com/111863692/189094338-bb56f1ff-ecec-4349-8095-f169f96ead38.png)
 
 2.lalu masukkan api token ke server kamu seperti kemarin, jika sudah lakukan
-
-3.certbot certonly \
+  certbot certonly \
   --dns-cloudflare \
   --dns-cloudflare-credentials ~/.secrets/certbot/cloudflare.ini \
   -d nama domain kamu
