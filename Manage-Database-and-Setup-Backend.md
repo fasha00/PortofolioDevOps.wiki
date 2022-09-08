@@ -30,7 +30,11 @@ masukkan ip server tujuan lalu masukkan name di sebelah ipnya agar ketik ingin m
 
 ![day2tips4](https://user-images.githubusercontent.com/111863692/189035690-b3301fe3-ff7b-4ba5-bfc7-7a914529413a.png)
 
-## cara install database
+# Database
+
+Database adalah sekumpulan informasi yang tersimpan di komputer secara sistematis, sehingga mudah untuk diakses oleh sebuah program komputer untuk memperoleh informasi data.
+
+## cara install database mysql
 
 1.buat vm untuk database terlebih dahulu setelah terbuat masuk ke vmnya  dan jalankan perintah `sudo apt update` 
 
@@ -95,6 +99,10 @@ ubah ip pada bind address dan dibawahnya menjadi 0.0.0.0
 4.lalu restart mysql agar perubahan terkonfirmasi 
 
 ![mysql140](https://user-images.githubusercontent.com/111863692/189069620-c090b566-b6e3-4da7-9653-ad1834b26bf7.png)
+
+5.untuk melihat database tanpa harus masuk ke database gunakan sudo mysqladmin -p -u fasha version
+
+![databasescreen](https://user-images.githubusercontent.com/111863692/189086377-57c65437-0634-4724-8516-ec6d22f18244.png)
 
 ## setup app backend
 
