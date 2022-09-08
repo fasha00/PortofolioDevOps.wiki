@@ -168,7 +168,12 @@ di sini certbot akan meminta email agar certbot bisa mengirimkan informasi ke em
 
 ![certbotconfirm](https://user-images.githubusercontent.com/111863692/189082448-47ca781e-cccd-4a8d-8e1e-b459bb748e75.png)
 
+# integrasi antar frontend dan backend
 
+1.masuk ke file dumbflix-frontend/src/config/api.js
 
+![setupbackend7](https://user-images.githubusercontent.com/111863692/189083713-28af6147-e132-4f3c-8a29-9a28abc0b5e1.png)
 
+2.ganti nama domain backend kamu pada base url tersebut
 
+![apiconfig](https://user-images.githubusercontent.com/111863692/189084477-9e4d98a4-9b91-4025-8136-2ddfa61d7465.png)
