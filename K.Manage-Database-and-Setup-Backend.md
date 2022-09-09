@@ -112,7 +112,7 @@ ubah ip pada bind address dan dibawahnya menjadi 0.0.0.0
 
 2.install engine untuk install nodejs 10, jika sudah jalankan `nvm i 10` lalu `nvm use 10` lalu `npm install` di folder backend
 
-![setupbackend9](https://user-images.githubusercontent.com/111863692/189072979-c96de210-ea49-4b50-a0b0-6054a014c7d0.png)
+![installbckend1](https://user-images.githubusercontent.com/111863692/189252810-0bd35674-5e96-457e-b89c-ec56bd33cbc5.png)
 
 3.lalu masuk ke file config.json `sudo nano config/config.json` 
 
