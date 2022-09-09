@@ -190,8 +190,6 @@ di sini certbot akan meminta email agar certbot bisa mengirimkan informasi ke em
 
 4.buka browser kalian masukan domain frontend lalu lakukan register
 
-![final backend](https://user-images.githubusercontent.com/111863692/189274276-554979c6-f9a2-4fc4-87f2-277ae0e1dce0.png)
-
 ![final backendfrontend](https://user-images.githubusercontent.com/111863692/189274287-497528f5-c86f-42ff-bf1f-661ee24f416c.png)
 
 jika muncul seperti di atas maka telah sukses melakukan integrasi frontend dan backend
