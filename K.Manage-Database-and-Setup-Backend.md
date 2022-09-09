@@ -186,9 +186,18 @@ di sini certbot akan meminta email agar certbot bisa mengirimkan informasi ke em
 
 ![apiconfig](https://user-images.githubusercontent.com/111863692/189084477-9e4d98a4-9b91-4025-8136-2ddfa61d7465.png)
 
+3.jika sudah jalankan aplikasi backend dan frontend 
 
+4.buka browser kalian masukan domain frontend lalu lakukan register
+
+![final backend](https://user-images.githubusercontent.com/111863692/189274276-554979c6-f9a2-4fc4-87f2-277ae0e1dce0.png)
+
+![final backendfrontend](https://user-images.githubusercontent.com/111863692/189274287-497528f5-c86f-42ff-bf1f-661ee24f416c.png)
+
+jika muncul seperti di atas maka telah sukses melakukan integrasi frontend dan backend
 
 challange certbot
+
 1.install certbot terlebih dahulu jika sudah  lakuka confirm plugin containment level
 
   `sudo snap set certbot trust-plugin-with-root=ok`
