@@ -8,7 +8,7 @@ install docker with script
 
 `docker login -u username -p password`
 
-install frontend di docker
+# install frontend di docker
 
 1. pastikan sudah menginstall frontendnya, jika sudah
 
