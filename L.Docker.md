@@ -1,3 +1,57 @@
+install docker with script
+
+1.buat file bash lalu masukkan perintah yang diperlukan untuk installasi docker
+
+![shinstalldocker](https://user-images.githubusercontent.com/111863692/189925456-2352fd37-8501-4137-b8b1-52b2d2ac5b3d.png)
+
+2.login akun docker kamu diterminal
+
+`docker login -u username -p password`
+
+install frontend di docker
+
+1. pastikan sudah menginstall frontendnya, jika sudah
+
+![docker fe1](https://user-images.githubusercontent.com/111863692/189926238-a308b541-a3a2-49d5-9ea0-7dad63288962.png)
+
+2.buat Dockerfile, masukkan perintah yang dibutuhkan untuk frontend
+  
+FROM node:10
+WORKDIR /app
+COPY . .
+RUN npm install
+EXPOSE 3000
+CMD ["npm", "start"]
+
+![dockerfe2](https://user-images.githubusercontent.com/111863692/189926857-01553f56-6345-4765-8af6-4aace510194c.png)
+
+jika sudah save lalu keluar
+
+3.lalu jalankan aplikasi frontendnya agar berbentuk images
+
+docker build -t (namaimages:tag) . (agar bisa lakukan push ke registry pastikan namaimages sesuai dengan namauser/repositori dockerhub kamu:tag)
+
+![dockerfe3](https://user-images.githubusercontent.com/111863692/189927684-42ca8803-1e26-4959-bf52-582c5fcde64e.png)
+
+4.setelah itu lakukan push ke dockerhub kamu  `docker push fasha00/dumbflix:v1
+
+![dockerfe4push](https://user-images.githubusercontent.com/111863692/189928989-dba9e64b-3c7c-47b8-b895-83357865122e.png)
+
+cek di repositori hub kamu apakah sudah terpush
+
+![dockerpushproog](https://user-images.githubusercontent.com/111863692/189929701-6e6b9881-78e4-40d7-bc4b-4ea6ee2eba50.png)
+
+5.lalu jalankan images frontend sebagai container `docker run -d --name nama_container -p 3000:3000 (source images:tag)
+
+![dockerfe7](https://user-images.githubusercontent.com/111863692/189929461-090fa6e8-3830-41c1-84ab-c4a431892a27.png)
+
+## menjalankan frontend menggunakan compose
+
+
+
+
+
+
 menggunakan dns cloudflare
 1.masuk ke cloudflare lalu ke bagian dns, masukkan nama domain dan ip dituju
 
