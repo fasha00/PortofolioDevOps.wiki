@@ -93,6 +93,8 @@ click install without restart
 
 ![jenkinscrrede6](https://user-images.githubusercontent.com/111863692/190265835-bd466b49-c322-4f6f-a9df-f9954961ba2a.png)
 
+![jeninscrede6](https://user-images.githubusercontent.com/111863692/190268064-42c7136d-bb1b-42b6-b4ac-1f010ba18a0e.png)
+
 lalu copy semua isi dari (id_rsa) private ssh
 
 14.click manage credentials
