@@ -73,11 +73,11 @@ masukkan password yang sudah kalian copy tadi dari logs jenkins1, lalu continue
 
 ![managecredj1](https://user-images.githubusercontent.com/111863692/190264897-a727eb4f-7106-4472-94e3-c3ef9d484c8f.png)
 
-11.lalu click manage plugins 
+lalu click manage plugins 
 
-click available 
+11.click available 
 
-search ssh agent
+ search ssh agent
 
 ![installjenkins10](https://user-images.githubusercontent.com/111863692/190265126-3362c59e-37a8-4f49-b1ea-c9d8a5ef6e9b.png)
 
