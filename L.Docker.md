@@ -1,58 +1,233 @@
-install docker with script
 
-1.buat file bash lalu masukkan perintah yang diperlukan untuk installasi docker
+# Day 3
 
-![shinstalldocker](https://user-images.githubusercontent.com/111863692/189925456-2352fd37-8501-4137-b8b1-52b2d2ac5b3d.png)
+# Docker
 
-2.login akun docker kamu diterminal
+## Buat Script Untuk Instalasi Docker Secara Otomatis
 
-`docker login -u username -p password`
+```
+#!/bin/bash
 
-# install frontend di docker
+sudo apt-get update
 
-1. pastikan sudah menginstall frontendnya, jika sudah
+sudo apt-get install \ ca-certificates \ curl \ gnupg \ lsb-release \ apt-transport-https \ software-properties-common
 
-![docker fe1](https://user-images.githubusercontent.com/111863692/189926238-a308b541-a3a2-49d5-9ea0-7dad63288962.png)
+sudo mkdir -p /etc/apt/keyrings
 
-2.buat Dockerfile, masukkan perintah yang dibutuhkan untuk frontend
-  
+curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo gpg --dearmor -o /etc/apt/keyrings/docker.gpg
+
+echo \
+  "deb [arch=$(dpkg --print-architecture) signed-by=/etc/apt/keyrings/docker.gpg] https://download.docker.com/linux/ubuntu \
+  $(lsb_release -cs) stable" | sudo tee /etc/apt/sources.list.d/docker.list > /dev/null
+
+sudo apt-get update
+
+sudo apt-get install docker-ce docker-ce-cli containerd.io docker-compose-plugin
+
+docker -v
+```
+
+![](https://github.com/yuuzukatsu/Stage-2-Devops-Malik/raw/main/media/day3/14.png)
+
+## Frontend App in Docker
+
+### Buat file bernama Dockerfile dan masukkan konfigurasi di bawah ini
+
+```
+FROM node:[version]
+WORKDIR [directory]
+COPY . .
+RUN npm install
+EXPOSE 3000
+CMD [ "npm", "start" ]
+```
+
+![](https://github.com/yuuzukatsu/Stage-2-Devops-Malik/raw/main/media/day3/1.png)
+
+![](https://github.com/yuuzukatsu/Stage-2-Devops-Malik/raw/main/media/day3/2.png)
+
+### Jalankan perintah build untuk melakukan build Dockerfile yang telah dibuat agar dapat menjadi Docker Images.
+
+![](https://github.com/yuuzukatsu/Stage-2-Devops-Malik/raw/main/media/day3/3.png)
+
+![](https://github.com/yuuzukatsu/Stage-2-Devops-Malik/raw/main/media/day3/4.png)
+
+### Push images yang ada di local ke dalam server di Dockerhub/docker registry.
+
+![](https://github.com/yuuzukatsu/Stage-2-Devops-Malik/raw/main/media/day3/5.png)
+
+![](https://github.com/yuuzukatsu/Stage-2-Devops-Malik/raw/main/media/day3/11.png)
+
+### Buat Docker Container
+
+```
+docker container create --name (name) -p (custom-port):(application-port) (images):(tag)
+```
+
+![](https://github.com/yuuzukatsu/Stage-2-Devops-Malik/raw/main/media/day3/8.png)
+
+### Jalankan Docker Container
+
+docker container start (name)
+
+![](https://github.com/yuuzukatsu/Stage-2-Devops-Malik/raw/main/media/day3/9.png)
+
+### Buat file bernama docker-compose.yaml
+
+```
+version: '3.8'
+services:
+ frontend:
+   build: .
+   container_name: dumbways-frontend
+   image: malikalrk/dumbways-fe:1.0
+   stdin_open: true
+   ports:
+    - 3000:3000
+```
+
+![](https://github.com/yuuzukatsu/Stage-2-Devops-Malik/raw/main/media/day3/10.png)
+
+![](https://github.com/yuuzukatsu/Stage-2-Devops-Malik/raw/main/media/day3/15.png)
+
+### Jalankan docker compose yang telah dibuat
+
+![](https://github.com/yuuzukatsu/Stage-2-Devops-Malik/raw/main/media/day3/12.png)
+
+### Integrasikan Frontend dan Backend
+
+Edit file API
+
+![](https://github.com/yuuzukatsu/Stage-2-Devops-Malik/raw/main/media/day3/6.png)
+
+### Coba Akses Aplikasi pada Web
+
+![](https://github.com/yuuzukatsu/Stage-2-Devops-Malik/raw/main/media/day3/13.png)
+
+
+## Deploy Backend Dumbflix dan Database dalam 1 Docker Compose
+
+### Step 1
+
+Clone Repo Backend Dumbflix
+```
+git clone https://github.com/dumbwaysdev/dumbflix-backend.git
+```
+![image1](https://user-images.githubusercontent.com/111863692/190391877-ab78549a-cf81-455a-99cf-a7835473b04b.png)
+
+### Step 2
+
+Ikuti instruksi didalam `README.md`
+
+![image2](https://user-images.githubusercontent.com/111863692/190391913-6befb506-6131-4387-a5c2-52f6a7635a7c.png)
+
+Edit file `~/dumbflix-backend/config/config.json` Sesuaikan dengan
+database yang akan dibuat
+
+![image3](https://user-images.githubusercontent.com/111863692/190391940-9194a6f7-0210-463f-a78b-9403b4fc72d0.png)
+
+### Step 3
+
+Buat file `Dockerfile`, dan isikan berikut
+```
 FROM node:10
 WORKDIR /app
 COPY . .
 RUN npm install
-EXPOSE 3000
+RUN npm install sequelize-cli
+RUN wget https://raw.githubusercontent.com/vishnubob/wait-for-it/master/wait-for-it.sh
+RUN chmod +x wait-for-it.sh
+RUN echo '#!/bin/bash' > start-server.sh
+RUN echo 'npx sequelize-cli db:migrate' >> start-server.sh
+RUN echo 'npm start' >> start-server.sh
+RUN chmod +x start-server.sh
+EXPOSE 5000
 CMD ["npm", "start"]
+```
+![image4](https://user-images.githubusercontent.com/111863692/190391966-e588e72f-184a-4ee2-a176-00731d2d5f53.png)
 
-![dockerfe2](https://user-images.githubusercontent.com/111863692/189926857-01553f56-6345-4765-8af6-4aace510194c.png)
+### Step 4
 
-jika sudah save lalu keluar
+Buat file `docker-compose.yml` dan isikan berikut
+```
+version: '3.8'
+services:
+  backend:
+    build: .
+    depends_on:
+      - db
+    ports:
+      - '5000:5000'
+    expose:
+      - '5000'
+    command: ./wait-for-it.sh db:3306 -s -t 0 -- ./start-server.sh
+  db:
+    image: mysql:8
+    restart: always
+    environment:
+      MYSQL_DATABASE: 'dumbflix'
+      MYSQL_USER: 'dumbflix'
+      MYSQL_PASSWORD: 'dumbflix'
+      MYSQL_ROOT_PASSWORD: 'P4ssword!'
+    ports:
+      - '3306:3306'
+    expose:
+      - '3306'
+    volumes:
+      - database:/var/lib/mysql
 
-3.lalu jalankan aplikasi frontendnya agar berbentuk images
+volumes:
+```
 
-docker build -t (namaimages:tag) . (agar bisa lakukan push ke registry pastikan namaimages sesuai dengan namauser/repositori dockerhub kamu:tag)
+### Step 5
 
-![dockerfe3](https://user-images.githubusercontent.com/111863692/189927684-42ca8803-1e26-4959-bf52-582c5fcde64e.png)
+Jalankan command docker compose untuk mulai build
+```
+docker compose up -d
+```
+![image5](https://user-images.githubusercontent.com/111863692/190392150-18547889-f344-4d20-bd5c-4bb01d846417.png)
 
-4.setelah itu lakukan push ke dockerhub kamu  `docker push fasha00/dumbflix:v1
+### Step 6
 
-![dockerfe4push](https://user-images.githubusercontent.com/111863692/189928989-dba9e64b-3c7c-47b8-b895-83357865122e.png)
+Cek aplikasi sudah berjalan
 
-cek di repositori hub kamu apakah sudah terpush
+![image](https://user-images.githubusercontent.com/67664879/189705438-9fd029f2-5bc0-43ca-905a-2232871a1277.png)
 
-![dockerpushproog](https://user-images.githubusercontent.com/111863692/189929701-6e6b9881-78e4-40d7-bc4b-4ea6ee2eba50.png)
+![image](https://user-images.githubusercontent.com/67664879/189705577-8425fba6-0e60-45a2-9d30-cf9c15f9b0cc.png)
 
-5.lalu jalankan images frontend sebagai container `docker run -d --name nama_container -p 3000:3000 (source images:tag)
-
-![dockerfe7](https://user-images.githubusercontent.com/111863692/189929461-090fa6e8-3830-41c1-84ab-c4a431892a27.png)
-
-## menjalankan frontend menggunakan compose
-
-
-
+![image](https://user-images.githubusercontent.com/67664879/189705944-e3ef6d93-126f-4d06-97cc-8069c5d5715d.png)
 
 
+## Upload Docker Images ke hub.docker.com
+
+### Step 1
+
+Login ke docker dengan command berikut
+```
+docker login
+```
+![image7](https://user-images.githubusercontent.com/111863692/190392261-0a64ee0c-80e1-46b2-9748-1aa24f12bc08.png)
+
+### Step 2
+
+Jalankan command berikut untuk memberi tag ke images yang akan di upload
+```
+docker tag <nama images>:latest <username>/dumbflix-backend:v1
+```
+![image8](https://user-images.githubusercontent.com/111863692/190392285-8e49482e-ef50-4ecc-833a-62539f534c32.png)
+
+### Step 3
+
+Lakukan push dengan command berikut
+```
+docker image push yuuzukatsu/dumbflix-backend:v1
+```
+![image9](https://user-images.githubusercontent.com/111863692/190392313-bcabc0db-7fe0-456a-b199-fe7bbd56e912.png)
+
+# reverse proxy and use cerbot
 
 menggunakan dns cloudflare
+
 1.masuk ke cloudflare lalu ke bagian dns, masukkan nama domain dan ip dituju
 
 frontend
@@ -116,8 +291,6 @@ nanti akan di tanya email dan lain lain sesuai preferensi kalian
 ![certbotfrontend](https://user-images.githubusercontent.com/111863692/189659528-13c2d906-911c-46cd-aa17-9612e8aeb392.png)
 
 ![bckendcertbot](https://user-images.githubusercontent.com/111863692/189660165-cfc9a838-a608-420f-a396-52816ba38760.png)
-
-
 
 
 
