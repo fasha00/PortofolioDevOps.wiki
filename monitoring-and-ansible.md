@@ -51,7 +51,34 @@ bisa terlihat konfigurasi telah berhasil dengan password yang sama dengan server
 
 ![ansibledock4](https://user-images.githubusercontent.com/111863692/191475722-9551b3b3-a4e2-4598-9b7a-5c06c05f2b75.png)
 
-4.buat file docker compose untuk server yang dituju
+4.buat direktori baru untuk docker compose
+
+![ansibledock10](https://user-images.githubusercontent.com/111863692/191478440-374d290b-99dc-46a8-af93-7388b06e2299.png)
+
+5.buat file docker compose untuk server yang dituju, di sini saya ingin install tools untuk monitoring(node exporter.prometheus,grafana)
+
+![ansibledock8](https://user-images.githubusercontent.com/111863692/191478089-dc72a198-841f-4020-a0ac-1b37e6b58f81.png)
+
+![ansibledock9](https://user-images.githubusercontent.com/111863692/191478193-74d51d55-d6ce-41b4-b9df-672644a1cdce.png)
+
+6.jika sudah kita buat dulu file konfigurasi prometheus.yaml agar bisa terkonfigurasi dengan nodeexporter masih di dalam folder yang tadi
+
+![ansibledock12](https://user-images.githubusercontent.com/111863692/191478901-8d007fbb-6169-4d29-84f4-2fef43e8d7a3.png)
+
+masukkan ip yang dituju dengan port sesuai dengan docker compose tadi
+
+8.kembali ke direktori ansible lalu buat file untuk menjalankan tugas tugasnya 
+
+![ansibledock15](https://user-images.githubusercontent.com/111863692/191484895-319de28f-3cba-4a34-bbe7-22d3a6d032b5.png)
+
+bisa di lihat kita akan mengopy semua file yang ada di docker compose tadi ke server remote yang di tuju
+
+9.lalu jalankan `ansible-playbook dockermonitoring.yaml`
+
+![ansibledock16](https://user-images.githubusercontent.com/111863692/191484709-8a97536c-5e1a-45ce-a24d-5cc47b94fef6.png)
+
+![ansibledock16](https://user-images.githubusercontent.com/111863692/191485133-cf62613f-4738-456c-8335-83506dbb2309.png)
 
 
-4.sekarang install monitoring sekaligus menjalankan perintahnya
+
+10.
