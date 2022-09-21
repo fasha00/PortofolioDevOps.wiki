@@ -38,7 +38,35 @@ nanti akan di suruh masukkan password server jika sudah maka akan keluar passwor
 
 bisa terlihat konfigurasi telah berhasil dengan password yang sama dengan server kalian
 
+# install nginx with ansible
+1.buat directory yang berisi file konfigurasi reverse proxy untuk menyimpan konfigurasi reverse proxy
+
+![ansiblenginx1](https://user-images.githubusercontent.com/111863692/191486822-894f9bd4-a1d2-4b15-8474-7a5ac0dbd14c.png)
+
+
+2. buat file script untuk menjalankan install nginx dengan ansible
+
+![ansiblenginx3](https://user-images.githubusercontent.com/111863692/191487704-8d3cad63-a059-43fc-a399-c7ea5451412f.png)
+
+3. bisa di lihat file yang ada di local terpindah ke directory site available lalu link ke sites enable
+
+![ansiblenginx4](https://user-images.githubusercontent.com/111863692/191487846-e6d7d449-3e3e-44c7-a8e9-adb255ae5f2d.png)
+
+# use certbot with ansible
+1.buat script install certbot dan memakai certbot
+
+![ansiblenginx5](https://user-images.githubusercontent.com/111863692/191493500-8b19b957-c94d-4fc0-87ed-a9c1363dcacd.png)
+
+2.jalankan `ansible-playbook namafile.yaml`
+
+![ansiblenginx6](https://user-images.githubusercontent.com/111863692/191493647-dc64e394-e4b4-472e-a6fe-8e292acaace7.png)
+
+3.cek apakah situs sudah berjalan secara secure
+
+![ansiblenginx](https://user-images.githubusercontent.com/111863692/191493731-766b8975-da65-46d7-8d83-36e30ab6bb6f.png)
+
 # install docker with ansible
+
 1.kita buat file dengan ekstensi .yaml agar bisa di lakukan, lalu lakukan scripting install docker
 
 ![ansibledock1](https://user-images.githubusercontent.com/111863692/191474176-541fe8ea-3652-4113-866e-dba083c68c90.png)
@@ -79,6 +107,12 @@ bisa di lihat kita akan mengopy semua file yang ada di docker compose tadi ke se
 
 ![ansibledock16](https://user-images.githubusercontent.com/111863692/191485133-cf62613f-4738-456c-8335-83506dbb2309.png)
 
+![monitoring1](https://user-images.githubusercontent.com/111863692/191485457-38ea26a7-3f82-46fe-9a3d-f3495f9c19e9.png)
 
+![ansibledock18](https://user-images.githubusercontent.com/111863692/191485560-67ca9d8e-94d7-4008-a13b-2c22e8ded937.png)
 
-10.
+![ansiblenginx](https://user-images.githubusercontent.com/111863692/191493334-e7abe4eb-9311-44cf-92f8-309554fcf534.png)
+
+bisa terlihat aplikasi telah berjalan
+
+## grafana
