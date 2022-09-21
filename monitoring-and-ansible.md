@@ -116,3 +116,54 @@ bisa di lihat kita akan mengopy semua file yang ada di docker compose tadi ke se
 bisa terlihat aplikasi telah berjalan
 
 ## grafana
+
+1.masuk ke grafana dengan domain yang sudah di reverse proxy untuk id dan pw default masukkan saja id: admin pw: admin
+
+![grafana0 0 0](https://user-images.githubusercontent.com/111863692/191518105-95296709-a171-4aae-9b56-c6ed171326dd.png)
+
+![grafana0 0](https://user-images.githubusercontent.com/111863692/191517657-21e5f56b-b54a-4d97-9129-5cf8b6901132.png)
+
+2.masuk ke configuration (roda di sebelah kiri bawah)
+
+![grafananew1](https://user-images.githubusercontent.com/111863692/191521726-3f2a1578-67a1-4058-8a26-04e2b27a4b92.png)
+
+3.lalu add data source karena kita menggunakan prometheus jadi kita pilih prometheus
+
+![Uploading grafananew2.png…]()
+
+4.lalu masukkan url prometheus
+
+![grafananew3](https://user-images.githubusercontent.com/111863692/191522477-2b97fdac-3e34-4083-99cb-c8007e44696e.png)
+
+jika sudah save and exit di pilihan bawah
+
+5.lalu kembali ke menu awal pilih + new dashboard
+
+![grafananew4](https://user-images.githubusercontent.com/111863692/191522756-9ad9b363-62fa-4fba-a1c6-d49a0cb3a410.png)
+
+![grafananew5](https://user-images.githubusercontent.com/111863692/191522823-3f553dd6-c0a5-4d4f-b4ed-e9e4f98474a5.png)
+
+
+6.lalu pilih data source prometheus jika ingin memonitoring sesuatu pilih metric dan cari apa yang ingin di monitoring, run queries
+
+![grafananew6](https://user-images.githubusercontent.com/111863692/191523044-6bdb3ef7-221e-424b-b3d7-a28d6828060a.png)
+
+jika sudah click apply dan save dashboard
+
+![grafananew8](https://user-images.githubusercontent.com/111863692/191523368-e0ac5634-f755-44cd-976e-9adb6e7be660.png)
+
+
+
+
+ 
+
+
+
+
+
+
+
+
+
+
+
