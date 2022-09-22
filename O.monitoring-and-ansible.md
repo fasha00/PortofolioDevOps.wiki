@@ -7,7 +7,7 @@
 
 3.buat file untuk inventory kamu, masukkan ip server yang ingin anda konfigurasi
 
-![ansible2](https://user-images.githubusercontent.com/111863692/191465279-d43a8c60-5392-4868-aa5a-7b624ba16fea.png)
+![inventory](https://user-images.githubusercontent.com/111863692/191764509-226dbb07-f2c3-4bc4-913f-e9323938ba12.png)
 
 4.buat file untuk menampung priv key server kamu masih di folder ansible
 
