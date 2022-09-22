@@ -152,6 +152,11 @@ jika sudah click apply dan save dashboard
 
 ![grafananew8](https://user-images.githubusercontent.com/111863692/191523368-e0ac5634-f755-44cd-976e-9adb6e7be660.png)
 
+challange
+
+1. gunakan `--ask-become-pass` untuk menggunakan password server
+
+![challange1](https://user-images.githubusercontent.com/111863692/191762943-275187b3-1b4d-4d5c-93d0-a5f23301e517.png)
 
 
 
