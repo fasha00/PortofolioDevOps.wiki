@@ -134,3 +134,31 @@ note: jika kalian tidak bisa run nginxnya
 maka kalian tiba tiba akan keluar dari server master, masuk kembali
 
 lakukan perintah di atas sebelum install nginx
+
+## deploy app
+1. lakukan clone repository appnya `git clone https://github.com/toolkeet/dumbways-docker-microservices.git`
+2. masuk ke folder appnya lalu masuk ke file docker-compose.yml lakukan konfigurasi seperti berikut untuk buat nama image sesuaikan dengan akun docker kalian
+
+![kuberapp0](https://user-images.githubusercontent.com/111863692/191707335-b9658f26-2a20-48ae-aad9-9cfb28ed14b5.png)
+
+3.jika sudah save dan exit, lalu masuk ke file kubernetes.yml,sesuaikan dengan nama imagennya
+
+![kuberapp0 5](https://user-images.githubusercontent.com/111863692/191707290-053d9c85-20e7-4254-8d0b-a02f66468a80.png)
+
+4.lakukan docker-compose build masih di direkotori app
+
+![kubernetapp2 (copy)](https://user-images.githubusercontent.com/111863692/191708152-b5619daa-29f8-4725-821d-337018aa195c.png)
+
+5.pastikan kalian sudah login ke akun docker kalian, lalu lakukan push `docker push namaimages/todo-user:latest`
+
+![kuberapp4](https://user-images.githubusercontent.com/111863692/191709503-9f1aad93-db43-4533-bb97-9dd4a016059f.png)
+
+6.jika sudah lakukan kubectl apply -f kubernetes.yml di folder appnya
+
+![kuberdeployapp3](https://user-images.githubusercontent.com/111863692/191710187-2f4d806b-35c4-4909-84e1-c98eae96ed10.png)
+
+7.deploy mongo `kubectl expose deploy mongo --port 27017 --type nodeport
+
+![mongo](https://user-images.githubusercontent.com/111863692/191710488-1d125745-5894-4aa8-974f-06f5f48de629.png)
+
+![mongo2](https://user-images.githubusercontent.com/111863692/191710767-d6c87435-d69b-4cbf-88a6-4e9c866ccb83.png)
