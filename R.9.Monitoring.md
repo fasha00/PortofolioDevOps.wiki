@@ -62,6 +62,8 @@ sesuaikan dengan node yang sudah kalian install per server
 
 ![grafana5](https://user-images.githubusercontent.com/111863692/192816370-76adaeca-9b37-417e-bc15-edfe266b16ff.png)
 
+![grafanamonitoringserver](https://user-images.githubusercontent.com/111863692/194811382-feb3117d-921c-4d12-812e-4a9ef610ff26.png)
+
 ini untuk specific container
 
 ![newnewcontainermonitoring](https://user-images.githubusercontent.com/111863692/193245910-aadb293a-c13d-4d95-873a-bc4bbe5f2a6d.png)
