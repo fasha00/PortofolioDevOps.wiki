@@ -168,3 +168,127 @@ jika muncul seperti berikut maka konfigurasi telah berhasil dilakukan
 15.lalu buka browser kalian masukkan nama domain yang sudah di konfigurasi pada nginx
 
 ![final cloudflare](https://user-images.githubusercontent.com/111863692/188646100-33d2e215-210c-41db-ba0b-dc95211f66f7.png)
+
+
+# AWS (Amazon Web Service)
+1. di sini saya sudah masuk ke VPC lalu create VPC 
+
+![aws1](https://user-images.githubusercontent.com/111863692/195970634-67404a38-6374-4a4f-9c9c-39337be81169.png)
+
+![aws2](https://user-images.githubusercontent.com/111863692/195970654-4e254f39-445a-405a-b228-8f03300f4c74.png)
+
+isi ip addressnya sesuai yang kamu mau, jika sudah save
+
+2.lalu buat subnetnya private dan public subnet
+
+![aws3](https://user-images.githubusercontent.com/111863692/195970699-98bb16f7-714d-4934-9e3c-0421b5b9143c.png)
+
+![aws5](https://user-images.githubusercontent.com/111863692/195970752-1747ec7b-8385-49d1-a6e0-55a121d2ee86.png)
+
+3.lalu kita buat internet gateway agar bisa terkoneksi ke jaringan lain
+
+![aws6](https://user-images.githubusercontent.com/111863692/195970865-f68f1ce0-ebaf-4930-93a1-6cdafcbc5622.png)
+
+4.jika sudah kita pergi ke route tables lalu baut route table untuk public lalu sesuaikan dengan vps yang di buat tadi dan masukkan gatewaynya ke route public
+
+![aws7](https://user-images.githubusercontent.com/111863692/195971807-185484eb-63d6-4850-9a63-96b5cbe13514.png)
+
+sesuaikan untuk route public dengan subnet public yang di buat tadi
+
+![aws8](https://user-images.githubusercontent.com/111863692/195971841-ac150399-6b3b-4737-a634-25d7c8672b1d.png)
+
+5.jika sudah kita buat elastic ip
+
+![aws9](https://user-images.githubusercontent.com/111863692/195971871-be527984-e29c-4c16-8abd-40204b20ffaf.png)
+
+6.lalu pergi ke nat gateway settings allocate dengan elastic ip yang sudah di buat untuk nat tadi
+
+![aws10](https://user-images.githubusercontent.com/111863692/195971921-09a846a3-2b7f-4488-a536-859ca9c4c7d2.png)
+
+7.buat route tables lagi untuk private route tables sesuaikan dengan vpc nya dan masukkan subnet pirvatenya dan nat yang di buat tadi
+
+![aws12](https://user-images.githubusercontent.com/111863692/195972317-3d8c4ad5-0ab6-46ac-af9d-fd9240523c1f.png)
+
+8.lalu pergi ke ec2 dan create instancenya
+
+![aws13](https://user-images.githubusercontent.com/111863692/195972381-e7d183ba-508a-440f-a89f-df6efcbd1cc6.png)
+
+![aws15](https://user-images.githubusercontent.com/111863692/195972414-b17a1f5a-eaf6-41cf-be9f-50b36c323d3f.png)
+key pair login di butuhkan agar bisa masuk ke instance tersebut
+
+![aws16](https://user-images.githubusercontent.com/111863692/195972442-52034fd3-e3c0-43ff-83c1-dc784e83a9fc.png)
+
+inbound rules di butuhkan untuk aturan keamanan untuk instance tersebut
+
+![aws17](https://user-images.githubusercontent.com/111863692/195972479-135156e1-b64c-4336-9993-ae11fc1f5a2f.png)
+
+network settings bisa di sesuaikan
+
+9.jika sudah terbuat instancenya kita akan mendapatkan ip public dengan elastic ip
+
+![aws19](https://user-images.githubusercontent.com/111863692/195972522-c07725c3-0e99-4000-b430-f80373724aaf.png)
+
+associate elastic ip untuk instance tertentu
+
+10.jika sudah bisa masuk dengan terminal fasha.pem untuk key yang di buat tadi
+
+![aws21](https://user-images.githubusercontent.com/111863692/195972557-1696ad38-8e62-4612-b852-969e03ca0884.png)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
