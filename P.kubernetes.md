@@ -1,6 +1,8 @@
 # install kubernetes
 1.masuk ke root server sudo su
+
 2.buat server untuk master
+
 3.sudo apt install apt-transport-https curl untuk mengenable jalur http dan https
 
 lalu add kubernetes sign key `curl -s https://packages.cloud.google.com/apt/doc/apt-key.gpg | sudo apt-key add`
